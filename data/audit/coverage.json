@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-22T15:41:59.158Z",
+  "generatedAt": "2026-11-29T16:31:42.205Z",
   "catalogs": [
     {
       "name": "pokemon-it",
-      "updatedAt": "2026-11-17T11:53:13.285Z",
+      "updatedAt": "2026-11-24T13:44:04.505Z",
       "sets": 194,
       "cards": 21773,
       "primaryImages": 20218,
@@ -20,7 +20,7 @@
     },
     {
       "name": "pokemon-en",
-      "updatedAt": "2026-11-17T11:53:13.285Z",
+      "updatedAt": "2026-11-24T13:44:04.505Z",
       "sets": 221,
       "cards": 23912,
       "primaryImages": 22131,
@@ -52,7 +52,7 @@
     },
     {
       "name": "pokemon-ja",
-      "updatedAt": "2026-11-17T11:53:13.285Z",
+      "updatedAt": "2026-11-24T13:44:04.505Z",
       "sets": 204,
       "cards": 13156,
       "primaryImages": 3882,
@@ -479,7 +479,7 @@
     },
     {
       "name": "pokemon-zh-tw",
-      "updatedAt": "2026-11-17T11:53:13.285Z",
+      "updatedAt": "2026-11-24T13:44:04.505Z",
       "sets": 98,
       "cards": 7436,
       "primaryImages": 2146,
@@ -566,7 +566,7 @@
     },
     {
       "name": "pokemon-zh-cn",
-      "updatedAt": "2026-11-17T11:53:13.285Z",
+      "updatedAt": "2026-11-24T13:44:04.505Z",
       "sets": 56,
       "cards": 877,
       "primaryImages": 0,
@@ -755,9 +755,19 @@
           "declared": 150
         },
         {
+          "id": "CSM2bC",
+          "name": "交相辉映 魁",
+          "declared": 150
+        },
+        {
           "id": "csm2a",
           "name": "闪耀协同效应",
           "declared": 194
+        },
+        {
+          "id": "csm2b",
+          "name": "闪耀协同效应",
+          "declared": 193
         },
         {
           "id": "csm2c",
@@ -803,25 +813,15 @@
           "id": "CSM1aC",
           "name": "横空出世 赫",
           "declared": 151
-        },
-        {
-          "id": "CSM2bC",
-          "name": "交相辉映 魁",
-          "declared": 150
-        },
-        {
-          "id": "csm2b",
-          "name": "闪耀协同效应",
-          "declared": 193
         }
       ]
     },
     {
       "name": "yugioh",
-      "updatedAt": "2026-11-18T12:16:09.117Z",
-      "sets": 1039,
-      "cards": 44921,
-      "primaryImages": 44921,
+      "updatedAt": "2026-11-25T13:30:40.047Z",
+      "sets": 1040,
+      "cards": 45002,
+      "primaryImages": 45002,
       "primaryImageCoverage": 1,
       "variantMetadata": 0,
       "variantCoverage": 0,
@@ -854,8 +854,8 @@
       ]
     }
   ],
-  "yugiohMirroredImages": 44921,
-  "yugiohPrintings": 44921,
+  "yugiohMirroredImages": 45002,
+  "yugiohPrintings": 45002,
   "pricePoints": 140828,
   "tcgcsv": {
     "mappedCards": 18835,
@@ -867,14 +867,14 @@
     "version": 1,
     "source": "TCGCSV / TCGplayer",
     "archiveStart": "2024-02-08",
-    "updatedAt": "2026-11-22T14:44:28.071Z",
-    "targetDates": 75,
-    "completedDates": 442,
+    "updatedAt": "2026-11-29T15:43:27.123Z",
+    "targetDates": 76,
+    "completedDates": 449,
     "remainingDates": 0,
     "failedDates": 0,
     "mappedCards": 18835,
     "groups": 158,
-    "lastProcessed": "2026-11-12",
+    "lastProcessed": "2026-11-19",
     "nextDate": null,
     "archiveLagDays": 10
   },
