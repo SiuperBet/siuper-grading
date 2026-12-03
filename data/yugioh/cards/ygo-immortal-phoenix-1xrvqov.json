@@ -28,7 +28,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:63928793:IMPHEN034:ygo-immortal-phoenix-1xrvqov:ygo-ultra-rare",
@@ -59,7 +59,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:82951145:IMPHEN001:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
@@ -90,7 +90,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:59128241:IMPHEN048:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
@@ -121,7 +121,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:59128241:IMPHEN048:ygo-immortal-phoenix-1xrvqov:ygo-ultra-rare",
@@ -152,7 +152,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:64740385:IMPHEN031:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
@@ -183,7 +183,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:18446859:IMPHEN002:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
@@ -214,7 +214,69 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
+  },
+  {
+    "id": "yugioh:101403081:IMPHEN081:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
+    "cardId": "101403081",
+    "printingId": "yugioh:101403081:IMPHEN081:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
+    "game": "yugioh",
+    "name": "Nahar-Dex, Driver of the Seven Swords",
+    "number": "IMPH-EN081",
+    "collectionNumber": "IMPH-EN081",
+    "setId": "ygo-immortal-phoenix-1xrvqov",
+    "setCode": "IMPH-EN081",
+    "setName": "Immortal Phoenix",
+    "rarity": "Starlight Rare",
+    "edition": "",
+    "archetype": "",
+    "passcode": "101403081",
+    "type": "Effect Monster",
+    "attribute": "DARK",
+    "level": 7,
+    "rank": null,
+    "link": null,
+    "atk": 2000,
+    "def": 3000,
+    "image": "./assets/yugioh/thumbs/101403081.jpg",
+    "imageHigh": "./assets/yugioh/thumbs/101403081.jpg",
+    "artworkIds": [
+      101403081
+    ],
+    "price": null,
+    "source": "YGOPRODeck",
+    "updatedAt": "2026-12-03T03:08:47.276Z"
+  },
+  {
+    "id": "yugioh:101403081:IMPHEN081:ygo-immortal-phoenix-1xrvqov:ygo-ultra-rare",
+    "cardId": "101403081",
+    "printingId": "yugioh:101403081:IMPHEN081:ygo-immortal-phoenix-1xrvqov:ygo-ultra-rare",
+    "game": "yugioh",
+    "name": "Nahar-Dex, Driver of the Seven Swords",
+    "number": "IMPH-EN081",
+    "collectionNumber": "IMPH-EN081",
+    "setId": "ygo-immortal-phoenix-1xrvqov",
+    "setCode": "IMPH-EN081",
+    "setName": "Immortal Phoenix",
+    "rarity": "Ultra Rare",
+    "edition": "",
+    "archetype": "",
+    "passcode": "101403081",
+    "type": "Effect Monster",
+    "attribute": "DARK",
+    "level": 7,
+    "rank": null,
+    "link": null,
+    "atk": 2000,
+    "def": 3000,
+    "image": "./assets/yugioh/thumbs/101403081.jpg",
+    "imageHigh": "./assets/yugioh/thumbs/101403081.jpg",
+    "artworkIds": [
+      101403081
+    ],
+    "price": null,
+    "source": "YGOPRODeck",
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:71599345:IMPHEN067:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
@@ -245,7 +307,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:71599345:IMPHEN067:ygo-immortal-phoenix-1xrvqov:ygo-ultra-rare",
@@ -276,7 +338,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:101403030:IMPHEN030:ygo-immortal-phoenix-1xrvqov:ygo-starlight-rare",
@@ -307,7 +369,7 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:101403030:IMPHEN030:ygo-immortal-phoenix-1xrvqov:ygo-ultra-rare",
@@ -338,6 +400,6 @@
     ],
     "price": null,
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   }
 ]

@@ -32,11 +32,11 @@
       "priceType": "set_price",
       "condition": null,
       "value": 2.36,
-      "timestamp": "2026-11-25T13:30:40.047Z",
+      "timestamp": "2026-12-03T03:08:47.276Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   },
   {
     "id": "yugioh:42737833:HASEEN001:ygo-hidden-arsenal-special-edition-ridpxe:ygo-super-rare",
@@ -71,10 +71,10 @@
       "priceType": "set_price",
       "condition": null,
       "value": 2.45,
-      "timestamp": "2026-11-25T13:30:40.047Z",
+      "timestamp": "2026-12-03T03:08:47.276Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-11-25T13:30:40.047Z"
+    "updatedAt": "2026-12-03T03:08:47.276Z"
   }
 ]
