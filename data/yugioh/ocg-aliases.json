@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "YGOCDB",
-  "updatedAt": "2026-11-25T15:30:24.419Z",
-  "md5": "\"aa564307a3d792c364f05bb12481a55e\"",
+  "updatedAt": "2026-12-03T04:51:45.798Z",
+  "md5": "\"ea0edc5bba49dbb5ec0d44080872a0a1\"",
   "cards": 14445,
   "aliases": {
     "483": {
@@ -9117,7 +9117,7 @@
       "jpName": "魔導騎士 ディフェンダー",
       "jpRuby": "まどうきし　ディフェンダー",
       "zhName": "魔导骑士 防御者",
-      "scName": "",
+      "scName": "魔导骑士 防卫者",
       "cnocgName": "魔导骑士 防御者",
       "masterDuelName": "魔法骑士 防御者",
       "release": {
@@ -9129,7 +9129,10 @@
           "date": "2009-03-31",
           "pack": "SPELLCASTER'S COMMAND STRUCTURE DECK"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 魔法师族×同步召唤"
+        }
       }
     },
     "2526224": {
@@ -13677,7 +13680,7 @@
       "jpName": "盗賊の七つ道具",
       "jpRuby": "とうぞくのななつどうぐ",
       "zhName": "盗贼的七道具",
-      "scName": "",
+      "scName": "盗贼的七道具",
       "cnocgName": "盗贼的七道具",
       "masterDuelName": "盗贼的七道具",
       "release": {
@@ -13689,7 +13692,10 @@
           "date": "2002-06-26",
           "pack": "METAL RAIDERS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 龙族×融合召唤"
+        }
       }
     },
     "3825890": {
@@ -25490,7 +25496,7 @@
     },
     "7428507": {
       "cid": 23559,
-      "enName": "",
+      "enName": "Trirealm Rift Gorging Gorge",
       "jpName": "葬嶺異解△ヴェルヘイム",
       "jpRuby": "ソウレイイカイヴェルヘイム",
       "zhName": "葬岭异解△危尔海姆",
@@ -25502,7 +25508,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -29063,7 +29072,7 @@
     },
     "8540055": {
       "cid": 23556,
-      "enName": "",
+      "enName": "Trirealm Rift Blizzards",
       "jpName": "碧ノ異解△トゥオネラ",
       "jpRuby": "アオノイカイトゥオネラ",
       "zhName": "碧之异解△屠奥内拉",
@@ -29075,7 +29084,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -32027,7 +32039,7 @@
     },
     "9362643": {
       "cid": 23553,
-      "enName": "",
+      "enName": "The Bright Lights of Raise Moon",
       "jpName": "レイズ・ムーンの煌めき",
       "jpRuby": "レイズ・ムーンのきらめき",
       "zhName": "盈彩月夜之辉煌",
@@ -32039,7 +32051,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -32411,7 +32426,7 @@
     },
     "9484285": {
       "cid": 23550,
-      "enName": "",
+      "enName": "Squeeze, the Full Moon of Raise Moon - JACKPOT!",
       "jpName": "レイズ・ムーンの望 スクイーズ－ジャックポット",
       "jpRuby": "レイズ・ムーンののぞみ　スクイーズ－ジャックポット",
       "zhName": "盈彩月夜之望 斯奎兹-千金大奖",
@@ -32423,7 +32438,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -33386,7 +33404,7 @@
     },
     "9762295": {
       "cid": 23539,
-      "enName": "",
+      "enName": "Return Journey to the Light \"Zenet\"",
       "jpName": "光帰の旅－『セネト』",
       "jpRuby": "こうきのたび－『セネト』",
       "zhName": "归光之旅-『塞尼特』",
@@ -33398,7 +33416,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -34271,7 +34292,7 @@
     },
     "10007434": {
       "cid": 23533,
-      "enName": "",
+      "enName": "Zenet Revelator Amenhotep",
       "jpName": "セネトの啓示者－アメンホテプ",
       "jpRuby": "セネトのけいじしゃ－アメンホテプ",
       "zhName": "塞尼特的启示者-阿蒙霍特普",
@@ -34283,7 +34304,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -34296,7 +34320,7 @@
       "jpName": "勇気の旗印",
       "jpRuby": "ゆうきのはたじるし",
       "zhName": "勇气的旗印",
-      "scName": "",
+      "scName": "勇气的旗印",
       "cnocgName": "勇气的旗帜",
       "masterDuelName": "勇气的旗印",
       "release": {
@@ -34308,7 +34332,10 @@
           "date": "2003-07-18",
           "pack": "PHARAONIC GUARDIAN"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "10019086": {
@@ -35523,7 +35550,7 @@
       "jpName": "コマンド・ナイト",
       "jpRuby": "コマンド・ナイト",
       "zhName": "指挥骑士",
-      "scName": "",
+      "scName": "指令骑士",
       "cnocgName": "指令骑士",
       "masterDuelName": "指令骑士",
       "release": {
@@ -35535,7 +35562,10 @@
           "date": "2004-09-01",
           "pack": "COLLECTIBLE TIN SERIES 1"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "10383554": {
@@ -36281,7 +36311,7 @@
     },
     "10611873": {
       "cid": 23547,
-      "enName": "",
+      "enName": "Kulshe, the Beacon of Raise Moon",
       "jpName": "レイズ・ムーンの灯 クルーシェ",
       "jpRuby": "レイズ・ムーンのあかり　クルーシェ",
       "zhName": "盈彩月夜之灯 库露雪",
@@ -36293,7 +36323,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -37277,7 +37310,7 @@
     },
     "10884847": {
       "cid": 23536,
-      "enName": "",
+      "enName": "Zenet-Mose Nekhbet",
       "jpName": "セネトメス・ネクベト",
       "jpRuby": "セネトメス・ネクベト",
       "zhName": "塞尼特摩斯·尼库贝特",
@@ -37289,7 +37322,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -38645,7 +38681,7 @@
     },
     "11333460": {
       "cid": 23544,
-      "enName": "",
+      "enName": "Carol, the Elegance of Raise Moon",
       "jpName": "レイズ・ムーンの雅 キャロル",
       "jpRuby": "レイズ・ムーンのみやび　キャロル",
       "zhName": "盈彩月夜之雅 卡萝尔",
@@ -38657,7 +38693,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -40583,7 +40622,7 @@
       "zhName": "月光绯虎",
       "scName": "",
       "cnocgName": "月光绯虎",
-      "masterDuelName": "Lunalight Scarlet Tiger",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -42827,7 +42866,7 @@
     },
     "12555008": {
       "cid": 23541,
-      "enName": "",
+      "enName": "Zenet Cataract",
       "jpName": "光器の瀑布",
       "jpRuby": "セネト・カタラクト",
       "zhName": "光器之瀑布",
@@ -42839,7 +42878,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -52992,7 +53034,7 @@
       "jpName": "騎士デイ・グレファー",
       "jpRuby": "ナイトデイ・グレファー",
       "zhName": "骑士 迪·格雷法",
-      "scName": "",
+      "scName": "骑士 戴・古雷法",
       "cnocgName": "骑士 迪·格雷法",
       "masterDuelName": "骑士 迪格雷法",
       "release": {
@@ -53004,7 +53046,10 @@
           "date": "2013-11-08",
           "pack": "SHADOW SPECTERS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "15771991": {
@@ -57663,7 +57708,7 @@
       "jpName": "融合徴兵",
       "jpRuby": "ゆうごうちょうへい",
       "zhName": "融合征兵",
-      "scName": "",
+      "scName": "融合征兵",
       "cnocgName": "融合征兵",
       "masterDuelName": "融合征兵",
       "release": {
@@ -57675,7 +57720,10 @@
           "date": "2015-05-15",
           "pack": "CROSSED SOULS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 龙族×融合召唤"
+        }
       }
     },
     "17197110": {
@@ -59777,7 +59825,7 @@
       "zhName": "具象天使之问",
       "scName": "",
       "cnocgName": "隐天来希排局",
-      "masterDuelName": "Angelechy Problem",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -96221,7 +96269,7 @@
       "zhName": "牙城之具象天使",
       "scName": "",
       "cnocgName": "隐天来希城堡",
-      "masterDuelName": "Angelechy Bastion",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -112583,7 +112631,7 @@
     },
     "33700664": {
       "cid": 23563,
-      "enName": "",
+      "enName": "Trirealm Rift Vilvortex",
       "jpName": "異解△領域－ヴァルヴォルス",
       "jpRuby": "イカイリョウイキ－ヴァルヴォルス",
       "zhName": "异解△领域-瓦尔涡罗斯",
@@ -112595,7 +112643,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -113066,7 +113117,7 @@
     },
     "33822112": {
       "cid": 23560,
-      "enName": "",
+      "enName": "Trirealm Rift Savage Storms",
       "jpName": "狂嵐異解△プルートニオン",
       "jpRuby": "キョウランイカイプルートニオン",
       "zhName": "狂岚异解△普戮托尼翁",
@@ -113078,7 +113129,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -113955,7 +114009,7 @@
       "jpName": "漆黒のパワーストーン",
       "jpRuby": "しっこくのパワーストーン",
       "zhName": "漆黑的能量石",
-      "scName": "",
+      "scName": "漆黑的能量石",
       "cnocgName": "漆黑的能量石",
       "masterDuelName": "漆黑的魔力石",
       "release": {
@@ -113967,7 +114021,10 @@
           "date": "2003-10-10",
           "pack": "MAGICIAN'S FORCE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 魔法师族×同步召唤"
+        }
       }
     },
     "34031284": {
@@ -115997,7 +116054,7 @@
     },
     "34645790": {
       "cid": 23557,
-      "enName": "",
+      "enName": "Trirealm Rift Blaze",
       "jpName": "緋ノ異解△ナラカ",
       "jpRuby": "アケノイカイナラカ",
       "zhName": "绯之异解△奈落迦",
@@ -116009,7 +116066,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -119516,7 +119576,7 @@
     },
     "35761342": {
       "cid": 23554,
-      "enName": "",
+      "enName": "Trirealm Rift Hollows",
       "jpName": "虚ノ異解△ゲヘナ",
       "jpRuby": "ウツロノイカイゲヘナ",
       "zhName": "虚之异解△盖赫纳",
@@ -119528,7 +119588,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -134517,7 +134580,7 @@
       "jpName": "ツイン・ブレイカー",
       "jpRuby": "ツイン・ブレイカー",
       "zhName": "双剑破坏者",
-      "scName": "",
+      "scName": "双剑破坏者",
       "cnocgName": "双剑破坏者",
       "masterDuelName": "双剑破坏者",
       "release": {
@@ -134529,7 +134592,10 @@
           "date": "2009-03-03",
           "pack": "CRIMSON CRISIS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "40227329": {
@@ -141803,7 +141869,7 @@
       "zhName": "四军之具象天使",
       "scName": "",
       "cnocgName": "隐天来希国王",
-      "masterDuelName": "Angelechy Shatranga",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -145847,7 +145913,7 @@
       "zhName": "森之圣兽 龙面花牝鹿",
       "scName": "",
       "cnocgName": "森之圣兽 龙面花刻律涅牝鹿",
-      "masterDuelName": "Cerynemesia, Mystical Beast of the Forest",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -151133,7 +151199,7 @@
     },
     "45151304": {
       "cid": 23540,
-      "enName": "",
+      "enName": "Amduat Zenet",
       "jpName": "光器還魂の儀",
       "jpRuby": "アム・ドゥアセネト",
       "zhName": "光器还魂之仪",
@@ -151145,7 +151211,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -154982,7 +155051,7 @@
     },
     "46273941": {
       "cid": 23537,
-      "enName": "",
+      "enName": "Pere-Zenet Em Heru",
       "jpName": "光帰葬魂の儀",
       "jpRuby": "ペレセネト・エム・ヘル",
       "zhName": "归光葬魂之仪",
@@ -154994,7 +155063,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -157019,7 +157091,7 @@
     },
     "46983930": {
       "cid": 23551,
-      "enName": "",
+      "enName": "Stars of Raise Moon",
       "jpName": "レイズ・ムーンの星々",
       "jpRuby": "レイズ・ムーンのほしぼし",
       "zhName": "盈彩月夜之群星",
@@ -157031,7 +157103,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -157499,7 +157574,7 @@
     },
     "47095439": {
       "cid": 23534,
-      "enName": "",
+      "enName": "Zenet-Nakhte Sphinx",
       "jpName": "セネトナクト・スフィンクス",
       "jpRuby": "セネトナクト・スフィンクス",
       "zhName": "塞尼特纳赫特·斯芬克斯",
@@ -157511,7 +157586,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -159134,7 +159212,7 @@
     },
     "47605577": {
       "cid": 23548,
-      "enName": "",
+      "enName": "Squeeze, the New Moon of Raise Moon",
       "jpName": "レイズ・ムーンの朔 スクイーズ",
       "jpRuby": "レイズ・ムーンのはじめ　スクイーズ",
       "zhName": "盈彩月夜之朔 斯奎兹",
@@ -159146,7 +159224,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -159818,7 +159899,7 @@
     },
     "47828069": {
       "cid": 23545,
-      "enName": "",
+      "enName": "Lapi, the Wings of Raise Moon",
       "jpName": "レイズ・ムーンの翼 ラピ",
       "jpRuby": "レイズ・ムーンのつばさ　ラピ",
       "zhName": "盈彩月夜之翼 菈碧",
@@ -159830,7 +159911,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -163289,7 +163373,7 @@
     },
     "48940617": {
       "cid": 23542,
-      "enName": "",
+      "enName": "Zenet Thunder Fall",
       "jpName": "光器の降雷",
       "jpRuby": "セネト・サンダーフォール",
       "zhName": "光器之降雷",
@@ -163301,7 +163385,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -173531,7 +173618,7 @@
       "zhName": "冰原之始祖 欧德姆布拉",
       "scName": "",
       "cnocgName": "",
-      "masterDuelName": "Audhumla, Progenitor of the Frozen Expanse",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -180143,7 +180230,7 @@
       "zhName": "具象天使之乱",
       "scName": "",
       "cnocgName": "隐天来希干扰",
-      "masterDuelName": "Angelechy Disturbance",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -181733,7 +181820,7 @@
       "zhName": "远古者的见证人",
       "scName": "",
       "cnocgName": "远古见证者",
-      "masterDuelName": "Witness of the Ancient",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -184490,7 +184577,7 @@
       "zhName": "战马之具象天使",
       "scName": "",
       "cnocgName": "隐天来希战马",
-      "masterDuelName": "Angelechy Destrier",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -185634,7 +185721,7 @@
       "jpName": "収縮",
       "jpRuby": "しゅうしゅく",
       "zhName": "收缩",
-      "scName": "",
+      "scName": "收缩",
       "cnocgName": "收缩",
       "masterDuelName": "收缩",
       "release": {
@@ -185646,7 +185733,10 @@
           "date": "2006-05-06",
           "pack": "SHONEN JUMP Championship 2006"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 魔法师族×同步召唤"
+        }
       }
     },
     "55725117": {
@@ -202361,7 +202451,7 @@
     },
     "60811211": {
       "cid": 23561,
-      "enName": "",
+      "enName": "Trirealm Rift Darkness",
       "jpName": "虚蝕異解△ジャハンナム",
       "jpRuby": "キョショクイカイジャハンナム",
       "zhName": "虚蚀异解△灾罕纳姆",
@@ -202373,7 +202463,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -203135,7 +203228,7 @@
     },
     "61033809": {
       "cid": 23558,
-      "enName": "",
+      "enName": "Trirealm Rift Havocs",
       "jpName": "天霆異解△ヨミ",
       "jpRuby": "テンテイイカイヨミ",
       "zhName": "天霆异解△幽谜",
@@ -203147,7 +203240,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -210657,7 +210753,7 @@
       "jpName": "スター・チェンジャー",
       "jpRuby": "スター・チェンジャー",
       "zhName": "星级变化",
-      "scName": "",
+      "scName": "星级变换",
       "cnocgName": "星之变化术",
       "masterDuelName": "星级变换",
       "release": {
@@ -210669,7 +210765,10 @@
           "date": "2011-08-16",
           "pack": "GENERATION FORCE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 魔法师族×同步召唤"
+        }
       }
     },
     "63487632": {
@@ -215936,7 +216035,7 @@
     },
     "65195679": {
       "cid": 23564,
-      "enName": "",
+      "enName": "Trirealm Rift Verdict",
       "jpName": "異解△審判",
       "jpRuby": "イカイシンパン",
       "zhName": "异解△审判",
@@ -215948,7 +216047,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -228927,7 +229029,7 @@
       "jpName": "ライトニング・ボルテックス",
       "jpRuby": "ライトニング・ボルテックス",
       "zhName": "闪电旋涡",
-      "scName": "",
+      "scName": "闪电漩涡",
       "cnocgName": "闪电旋涡",
       "masterDuelName": "闪电旋涡",
       "release": {
@@ -228939,7 +229041,10 @@
           "date": "2005-03-01",
           "pack": "FLAMING ETERNITY"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 龙族×融合召唤"
+        }
       }
     },
     "69164989": {
@@ -235343,7 +235448,7 @@
     },
     "71155456": {
       "cid": 23555,
-      "enName": "",
+      "enName": "Trirealm Rift Heavens",
       "jpName": "天ノ異解△シェオル",
       "jpRuby": "ソラノイカイシェオル",
       "zhName": "天之异解△邪奥尔",
@@ -235355,7 +235460,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -238922,7 +239030,7 @@
     },
     "72278590": {
       "cid": 23538,
-      "enName": "",
+      "enName": "Zenet Per Aarkh",
       "jpName": "光帰への契り",
       "jpRuby": "セネト・ペル・アーク",
       "zhName": "归光之契",
@@ -238934,7 +239042,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -241316,7 +241427,7 @@
     },
     "72978038": {
       "cid": 23552,
-      "enName": "",
+      "enName": "Raise Moon - The City that Never Sleeps",
       "jpName": "眠らない街の『レイズ・ムーン』",
       "jpRuby": "ねむらないまちの『レイズ・ムーン』",
       "zhName": "未眠之城的『盈彩月夜』",
@@ -241328,7 +241439,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -241670,7 +241784,7 @@
     },
     "73090586": {
       "cid": 23549,
-      "enName": "",
+      "enName": "Cielo, the Night Sky of Raise Moon - No More Bets!",
       "jpName": "レイズ・ムーンの天 シエロ－ノーモアベット",
       "jpRuby": "レイズ・ムーンのよぞら　シエロ－ノーモアベット",
       "zhName": "盈彩月夜之天 西艾萝-一掷乾坤",
@@ -241682,7 +241796,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -243056,7 +243173,7 @@
     },
     "73490148": {
       "cid": 23535,
-      "enName": "",
+      "enName": "Tau-Zenet Adjat",
       "jpName": "タウセネト・アジャト",
       "jpRuby": "タウセネト・アジャト",
       "zhName": "塔乌塞尼特·阿贾特",
@@ -243068,7 +243185,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -245088,7 +245208,7 @@
       "jpName": "ならず者傭兵部隊",
       "jpRuby": "ならずものようへいぶたい",
       "zhName": "流氓佣兵部队",
-      "scName": "",
+      "scName": "无赖者佣兵部队",
       "cnocgName": "流氓佣兵部队",
       "masterDuelName": "流氓佣兵部队",
       "release": {
@@ -245100,7 +245220,10 @@
           "date": "2003-06-06",
           "pack": "LEGACY OF DARKNESS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "74137509": {
@@ -245420,7 +245543,7 @@
     },
     "74212164": {
       "cid": 23546,
-      "enName": "",
+      "enName": "Sharna, the Blade of Raise Moon",
       "jpName": "レイズ・ムーンの刃 シェーナ",
       "jpRuby": "レイズ・ムーンのやいば　シェーナ",
       "zhName": "盈彩月夜之刃 希耶娜",
@@ -245432,7 +245555,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -250718,7 +250844,7 @@
     },
     "75934716": {
       "cid": 23543,
-      "enName": "",
+      "enName": "Cielo, the Veil of Raise Moon",
       "jpName": "レイズ・ムーンの帳 シエロ",
       "jpRuby": "レイズ・ムーンのとばり　シエロ",
       "zhName": "盈彩月夜之帐 西艾萝",
@@ -250730,7 +250856,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -252414,7 +252543,7 @@
       "jpName": "心鎮壷",
       "jpRuby": "シン・ツェン・フー",
       "zhName": "心镇壶",
-      "scName": "",
+      "scName": "心镇壶",
       "cnocgName": "心镇壶",
       "masterDuelName": "心镇壶",
       "release": {
@@ -252426,7 +252555,10 @@
           "date": "2004-12-01",
           "pack": "RISE OF DESTINY"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "76520646": {
@@ -257490,7 +257622,7 @@
       "jpName": "黒魔力の精製者",
       "jpRuby": "くろまりょくのせいせいしゃ",
       "zhName": "黑魔力精制者",
-      "scName": "",
+      "scName": "黑魔力的精制者",
       "cnocgName": "黑魔力精制者",
       "masterDuelName": "黑魔力精制者",
       "release": {
@@ -257502,7 +257634,10 @@
           "date": "2010-02-16",
           "pack": "ABSOLUTE POWERFORCE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 魔法师族×同步召唤"
+        }
       }
     },
     "78135071": {
@@ -265016,7 +265151,7 @@
       "zhName": "具象天使e4开局",
       "scName": "",
       "cnocgName": "隐天来希开局e4",
-      "masterDuelName": "Angelechy Opening to e4",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -267735,7 +267870,7 @@
       "jpName": "朱雀の召喚士",
       "jpRuby": "すざくのしょうかんし",
       "zhName": "朱雀召唤士",
-      "scName": "",
+      "scName": "朱雀召唤士",
       "cnocgName": "朱雀召唤士",
       "masterDuelName": "朱雀的召唤士",
       "release": {
@@ -267747,7 +267882,10 @@
           "date": "2014-07-11",
           "pack": "SUPER STARTER SPACE-TIME SHOWDOWN"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 战士族×超量召唤"
+        }
       }
     },
     "81380218": {
@@ -267822,7 +267960,7 @@
       "jpName": "スタンピング・クラッシュ",
       "jpRuby": "スタンピング・クラッシュ",
       "zhName": "粉碎践踏",
-      "scName": "",
+      "scName": "践踏粉碎",
       "cnocgName": "粉碎践踏",
       "masterDuelName": "粉碎践踏",
       "release": {
@@ -267834,7 +267972,10 @@
           "date": "2003-06-06",
           "pack": "LEGACY OF DARKNESS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 龙族×融合召唤"
+        }
       }
     },
     "81386177": {
@@ -269186,7 +269327,7 @@
       "zhName": "应召之具象天使",
       "scName": "",
       "cnocgName": "隐天来希士兵",
-      "masterDuelName": "Angelechy Enlisted",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -276513,7 +276654,7 @@
       "jpName": "ゲイシャドウ",
       "jpRuby": "ゲイシャドウ",
       "zhName": "艺妓之影",
-      "scName": "",
+      "scName": "艺者暗影",
       "cnocgName": "艺妓之影",
       "masterDuelName": "艺妓之影",
       "release": {
@@ -276525,7 +276666,10 @@
           "date": "2008-09-02",
           "pack": "THE DUELIST GENESIS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 魔法师族×同步召唤"
+        }
       }
     },
     "84058253": {
@@ -278144,7 +278288,7 @@
     },
     "84512726": {
       "cid": 23532,
-      "enName": "",
+      "enName": "Zenet Revelator Nefertari",
       "jpName": "セネトの啓示者－ネフェルタリ",
       "jpRuby": "セネトのけいじしゃ－ネフェルタリ",
       "zhName": "塞尼特的启示者-奈菲尔塔利",
@@ -278156,7 +278300,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -281252,7 +281399,7 @@
       "zhName": "疾行机人 达磨打落人",
       "scName": "",
       "cnocgName": "高速拟人机 达摩落者",
-      "masterDuelName": "Speedroid Darumaknocker",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -309540,7 +309687,7 @@
       "jpName": "タイラント・ドラゴン",
       "jpRuby": "タイラント・ドラゴン",
       "zhName": "暴君龙",
-      "scName": "",
+      "scName": "暴君龙",
       "cnocgName": "暴君龙",
       "masterDuelName": "暴君龙",
       "release": {
@@ -309552,7 +309699,10 @@
           "date": "2003-06-06",
           "pack": "LEGACY OF DARKNESS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 龙族×融合召唤"
+        }
       }
     },
     "94573223": {
@@ -313800,7 +313950,7 @@
       "jpName": "ヘルカイザー・ドラゴン",
       "jpRuby": "ヘルカイザー・ドラゴン",
       "zhName": "地狱帝王龙",
-      "scName": "",
+      "scName": "地狱凯萨龙",
       "cnocgName": "地狱帝王龙",
       "masterDuelName": "地狱帝王龙",
       "release": {
@@ -313812,7 +313962,10 @@
           "date": "2007-08-15",
           "pack": "TACTICAL EVOLUTION"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-11-28",
+          "pack": "教学牌组 龙族×融合召唤"
+        }
       }
     },
     "95905259": {
@@ -314807,7 +314960,7 @@
     },
     "96205925": {
       "cid": 23562,
-      "enName": "",
+      "enName": "Trirealm Rift Delectation",
       "jpName": "異解△福音",
       "jpRuby": "イカイフクイン",
       "zhName": "异解△福音",
@@ -314819,7 +314972,10 @@
           "date": "2026-09-05",
           "pack": "デッキビルドパック - グロリアス・ヴィクターズ -"
         },
-        "en": null,
+        "en": {
+          "date": "2026-12-04",
+          "pack": "GLORIOUS VICTORS"
+        },
         "sc": {
           "date": "2026-10-03",
           "pack": "牌组构筑包 荣光胜利者"
@@ -321776,7 +321932,7 @@
       "zhName": "贪玩的呱呱公主",
       "scName": "",
       "cnocgName": "",
-      "masterDuelName": "Kerolia the Frolicsome",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
@@ -325304,7 +325460,7 @@
       "zhName": "静寂猛虎",
       "scName": "",
       "cnocgName": "",
-      "masterDuelName": "Tigress in Silent Repose",
+      "masterDuelName": "",
       "release": {
         "jp": null,
         "en": {
