@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T16:31:42.205Z",
+  "generatedAt": "2026-12-06T16:38:15.675Z",
   "catalogs": [
     {
       "name": "pokemon-it",
-      "updatedAt": "2026-11-24T13:44:04.505Z",
+      "updatedAt": "2026-12-01T21:04:54.543Z",
       "sets": 194,
       "cards": 21773,
       "primaryImages": 20218,
@@ -20,7 +20,7 @@
     },
     {
       "name": "pokemon-en",
-      "updatedAt": "2026-11-24T13:44:04.505Z",
+      "updatedAt": "2026-12-01T21:04:54.543Z",
       "sets": 221,
       "cards": 23912,
       "primaryImages": 22131,
@@ -52,7 +52,7 @@
     },
     {
       "name": "pokemon-ja",
-      "updatedAt": "2026-11-24T13:44:04.505Z",
+      "updatedAt": "2026-12-01T21:04:54.543Z",
       "sets": 204,
       "cards": 13156,
       "primaryImages": 3882,
@@ -479,7 +479,7 @@
     },
     {
       "name": "pokemon-zh-tw",
-      "updatedAt": "2026-11-24T13:44:04.505Z",
+      "updatedAt": "2026-12-01T21:04:54.543Z",
       "sets": 98,
       "cards": 7436,
       "primaryImages": 2146,
@@ -566,7 +566,7 @@
     },
     {
       "name": "pokemon-zh-cn",
-      "updatedAt": "2026-11-24T13:44:04.505Z",
+      "updatedAt": "2026-12-01T21:04:54.543Z",
       "sets": 56,
       "cards": 877,
       "primaryImages": 0,
@@ -818,10 +818,10 @@
     },
     {
       "name": "yugioh",
-      "updatedAt": "2026-11-25T13:30:40.047Z",
+      "updatedAt": "2026-12-03T03:08:47.276Z",
       "sets": 1040,
-      "cards": 45002,
-      "primaryImages": 45002,
+      "cards": 45034,
+      "primaryImages": 45034,
       "primaryImageCoverage": 1,
       "variantMetadata": 0,
       "variantCoverage": 0,
@@ -854,9 +854,9 @@
       ]
     }
   ],
-  "yugiohMirroredImages": 45002,
-  "yugiohPrintings": 45002,
-  "pricePoints": 140828,
+  "yugiohMirroredImages": 45034,
+  "yugiohPrintings": 45034,
+  "pricePoints": 168936,
   "tcgcsv": {
     "mappedCards": 18835,
     "mappedSets": 164,
@@ -867,14 +867,14 @@
     "version": 1,
     "source": "TCGCSV / TCGplayer",
     "archiveStart": "2024-02-08",
-    "updatedAt": "2026-11-29T15:43:27.123Z",
+    "updatedAt": "2026-12-06T15:50:11.088Z",
     "targetDates": 76,
-    "completedDates": 449,
+    "completedDates": 456,
     "remainingDates": 0,
     "failedDates": 0,
     "mappedCards": 18835,
     "groups": 158,
-    "lastProcessed": "2026-11-19",
+    "lastProcessed": "2026-11-26",
     "nextDate": null,
     "archiveLagDays": 10
   },
