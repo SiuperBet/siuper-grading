@@ -33,11 +33,11 @@
       "priceType": "set_price",
       "condition": null,
       "value": 4.77,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   },
   {
     "id": "yugioh:55713623:STONENSE2:ygo-strike-of-neos-special-edition-j0k3d6:ygo-super-rare",
@@ -72,10 +72,10 @@
       "priceType": "set_price",
       "condition": null,
       "value": 4.76,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   }
 ]

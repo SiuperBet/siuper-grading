@@ -32,11 +32,11 @@
       "priceType": "set_price",
       "condition": null,
       "value": 11.44,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   },
   {
     "id": "yugioh:37721209:HL1EN004:ygo-hobby-league-1-participation-cards-b-k2q4w7:ygo-super-rare",
@@ -71,10 +71,10 @@
       "priceType": "set_price",
       "condition": null,
       "value": 52.07,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   }
 ]

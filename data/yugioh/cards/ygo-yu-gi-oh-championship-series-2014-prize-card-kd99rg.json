@@ -32,11 +32,11 @@
       "priceType": "set_price",
       "condition": null,
       "value": 2534.65,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   },
   {
     "id": "yugioh:37910722:YCSWEN007:ygo-yu-gi-oh-championship-series-2014-prize-card-kd99rg:ygo-ultra-rare",
@@ -71,10 +71,10 @@
       "priceType": "set_price",
       "condition": null,
       "value": 2920.16,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   }
 ]

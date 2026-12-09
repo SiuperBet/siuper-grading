@@ -32,11 +32,11 @@
       "priceType": "set_price",
       "condition": null,
       "value": 10.82,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   },
   {
     "id": "yugioh:43366227:JUMPEN047:ygo-shonen-jump-december-2010-subscription-bonus-2qw458:ygo-ultra-rare",
@@ -71,10 +71,10 @@
       "priceType": "set_price",
       "condition": null,
       "value": 11.23,
-      "timestamp": "2026-12-03T03:08:47.276Z",
+      "timestamp": "2026-12-09T17:22:59.802Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-03T03:08:47.276Z"
+    "updatedAt": "2026-12-09T17:22:59.802Z"
   }
 ]

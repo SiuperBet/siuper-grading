@@ -2,12 +2,12 @@
   "databaseVersion": 1,
   "game": "yugioh",
   "source": "YGOPRODeck v7",
-  "updatedAt": "2026-12-03T03:08:47.276Z",
+  "updatedAt": "2026-12-09T17:22:59.802Z",
   "sets": 1040,
-  "printings": 45034,
+  "printings": 45048,
   "images": {
-    "new": 9,
-    "cached": 14702,
+    "new": 10,
+    "cached": 14704,
     "failed": 0
   }
 }
