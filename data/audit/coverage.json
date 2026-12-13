@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T16:38:15.675Z",
+  "generatedAt": "2026-12-13T23:10:39.129Z",
   "catalogs": [
     {
       "name": "pokemon-it",
-      "updatedAt": "2026-12-01T21:04:54.543Z",
+      "updatedAt": "2026-12-08T14:26:39.694Z",
       "sets": 194,
-      "cards": 21773,
+      "cards": 21780,
       "primaryImages": 20218,
-      "primaryImageCoverage": 0.9285812703807468,
+      "primaryImageCoverage": 0.9282828282828283,
       "variantMetadata": 0,
       "variantCoverage": 0,
       "emptySets": [
@@ -20,11 +20,11 @@
     },
     {
       "name": "pokemon-en",
-      "updatedAt": "2026-12-01T21:04:54.543Z",
+      "updatedAt": "2026-12-08T14:26:39.694Z",
       "sets": 221,
-      "cards": 23912,
+      "cards": 23919,
       "primaryImages": 22131,
-      "primaryImageCoverage": 0.9255185680829708,
+      "primaryImageCoverage": 0.9252477110247084,
       "variantMetadata": 0,
       "variantCoverage": 0,
       "emptySets": [
@@ -52,81 +52,16 @@
     },
     {
       "name": "pokemon-ja",
-      "updatedAt": "2026-12-01T21:04:54.543Z",
+      "updatedAt": "2026-12-08T14:26:39.694Z",
       "sets": 204,
-      "cards": 13156,
-      "primaryImages": 3882,
-      "primaryImageCoverage": 0.29507449072666464,
+      "cards": 13361,
+      "primaryImages": 4010,
+      "primaryImageCoverage": 0.3001272359853304,
       "variantMetadata": 0,
       "variantCoverage": 0,
       "emptySets": [
         {
-          "id": "CS4b",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS3a",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
           "id": "CS3b",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS3.5",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS4a",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS2.5",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS3D",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS1a",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS4Da",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS2b",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CSA",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS4",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS2a",
-          "name": "トリプレットビート",
-          "declared": 101
-        },
-        {
-          "id": "CS1b",
           "name": "トリプレットビート",
           "declared": 101
         },
@@ -136,14 +71,74 @@
           "declared": 101
         },
         {
+          "id": "CS2b",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS4a",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS2a",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS3.5",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS3D",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CSA",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS3a",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS4",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS4b",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS1b",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS4Da",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS2.5",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
+          "id": "CS1a",
+          "name": "トリプレットビート",
+          "declared": 101
+        },
+        {
           "id": "S10b",
           "name": "Pokémon GO",
           "declared": 71
-        },
-        {
-          "id": "S10D",
-          "name": "タイムゲイザー",
-          "declared": 67
         },
         {
           "id": "S8a",
@@ -224,11 +219,6 @@
           "id": "SM4+",
           "name": "GXバトルブースト",
           "declared": 114
-        },
-        {
-          "id": "SM3+",
-          "name": "ひかる伝説",
-          "declared": 72
         },
         {
           "id": "sm2+",
@@ -469,17 +459,12 @@
           "id": "ADV2",
           "name": "砂漠のきせき",
           "declared": 53
-        },
-        {
-          "id": "ADV1",
-          "name": "拡張パック",
-          "declared": 55
         }
       ]
     },
     {
       "name": "pokemon-zh-tw",
-      "updatedAt": "2026-12-01T21:04:54.543Z",
+      "updatedAt": "2026-12-08T14:26:39.694Z",
       "sets": 98,
       "cards": 7436,
       "primaryImages": 2146,
@@ -488,47 +473,12 @@
       "variantCoverage": 0,
       "emptySets": [
         {
-          "id": "CS4b",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS3a",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
           "id": "CS3b",
           "name": "三連音爆",
           "declared": 101
         },
         {
-          "id": "CS3.5",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS4a",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS2.5",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS3D",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS1a",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS4Da",
+          "id": "CS1.5",
           "name": "三連音爆",
           "declared": 101
         },
@@ -538,12 +488,7 @@
           "declared": 101
         },
         {
-          "id": "CSA",
-          "name": "三連音爆",
-          "declared": 101
-        },
-        {
-          "id": "CS4",
+          "id": "CS4a",
           "name": "三連音爆",
           "declared": 101
         },
@@ -553,12 +498,52 @@
           "declared": 101
         },
         {
+          "id": "CS3.5",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CS3D",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CSA",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CS3a",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CS4",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CS4b",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
           "id": "CS1b",
           "name": "三連音爆",
           "declared": 101
         },
         {
-          "id": "CS1.5",
+          "id": "CS4Da",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CS2.5",
+          "name": "三連音爆",
+          "declared": 101
+        },
+        {
+          "id": "CS1a",
           "name": "三連音爆",
           "declared": 101
         }
@@ -566,7 +551,7 @@
     },
     {
       "name": "pokemon-zh-cn",
-      "updatedAt": "2026-12-01T21:04:54.543Z",
+      "updatedAt": "2026-12-08T14:26:39.694Z",
       "sets": 56,
       "cards": 877,
       "primaryImages": 0,
@@ -641,8 +626,8 @@
         },
         {
           "id": "CSV1C",
-          "name": "亘古开来",
-          "declared": 127
+          "name": "宝石包 第一卷",
+          "declared": 9
         },
         {
           "id": "CS6.5C",
@@ -760,6 +745,11 @@
           "declared": 150
         },
         {
+          "id": "csm2c",
+          "name": "闪耀协同效应",
+          "declared": 192
+        },
+        {
           "id": "csm2a",
           "name": "闪耀协同效应",
           "declared": 194
@@ -768,11 +758,6 @@
           "id": "csm2b",
           "name": "闪耀协同效应",
           "declared": 193
-        },
-        {
-          "id": "csm2c",
-          "name": "闪耀协同效应",
-          "declared": 192
         },
         {
           "id": "CSM1.5C",
@@ -785,11 +770,6 @@
           "declared": 151
         },
         {
-          "id": "csm1c",
-          "name": "风暴涌现",
-          "declared": 212
-        },
-        {
           "id": "csm1a",
           "name": "风暴涌现",
           "declared": 211
@@ -798,6 +778,11 @@
           "id": "csm1b",
           "name": "风暴涌现",
           "declared": 204
+        },
+        {
+          "id": "csm1c",
+          "name": "风暴涌现",
+          "declared": 212
         },
         {
           "id": "CSM1cC",
@@ -818,10 +803,10 @@
     },
     {
       "name": "yugioh",
-      "updatedAt": "2026-12-03T03:08:47.276Z",
+      "updatedAt": "2026-12-09T17:22:59.802Z",
       "sets": 1040,
-      "cards": 45034,
-      "primaryImages": 45034,
+      "cards": 45048,
+      "primaryImages": 45048,
       "primaryImageCoverage": 1,
       "variantMetadata": 0,
       "variantCoverage": 0,
@@ -854,11 +839,11 @@
       ]
     }
   ],
-  "yugiohMirroredImages": 45034,
-  "yugiohPrintings": 45034,
-  "pricePoints": 168936,
+  "yugiohMirroredImages": 45048,
+  "yugiohPrintings": 45048,
+  "pricePoints": 203605,
   "tcgcsv": {
-    "mappedCards": 18835,
+    "mappedCards": 18838,
     "mappedSets": 164,
     "ambiguousSets": 11,
     "unmappedSets": 46
@@ -867,14 +852,14 @@
     "version": 1,
     "source": "TCGCSV / TCGplayer",
     "archiveStart": "2024-02-08",
-    "updatedAt": "2026-12-06T15:50:11.088Z",
+    "updatedAt": "2026-12-13T21:58:15.417Z",
     "targetDates": 76,
-    "completedDates": 456,
+    "completedDates": 463,
     "remainingDates": 0,
     "failedDates": 0,
-    "mappedCards": 18835,
+    "mappedCards": 18838,
     "groups": 158,
-    "lastProcessed": "2026-11-26",
+    "lastProcessed": "2026-12-03",
     "nextDate": null,
     "archiveLagDays": 10
   },
@@ -890,8 +875,8 @@
   "warnings": [
     "pokemon-it: 1 set senza carte nella fonte corrente",
     "pokemon-en: 4 set senza carte nella fonte corrente",
-    "pokemon-ja: 83 set senza carte nella fonte corrente",
-    "pokemon-ja: copertura immagini primarie 29.5%",
+    "pokemon-ja: 80 set senza carte nella fonte corrente",
+    "pokemon-ja: copertura immagini primarie 30.0%",
     "pokemon-zh-tw: 15 set senza carte nella fonte corrente",
     "pokemon-zh-tw: copertura immagini primarie 28.9%",
     "pokemon-zh-cn: 48 set senza carte nella fonte corrente",
