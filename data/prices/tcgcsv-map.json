@@ -2,11 +2,11 @@
   "version": 1,
   "source": "TCGCSV / TCGplayer",
   "categoryId": 3,
-  "updatedAt": "2026-12-06T14:41:00.555Z",
+  "updatedAt": "2026-12-13T20:20:07.230Z",
   "groups": 222,
   "sets": 221,
   "mappedSets": 164,
-  "mappedCards": 18835,
+  "mappedCards": 18838,
   "ambiguousSets": 11,
   "unmappedSets": 46,
   "note": "Only English Pokemon printings are mapped to TCGplayer. Mapping requires a high-confidence set match and numbered product match; no cross-language backfill.",
@@ -97,9 +97,9 @@
       "groupId": 24451,
       "groupName": "ME: Mega Evolution Promo",
       "score": 108,
-      "cards": 112,
-      "mapped": 79,
-      "ambiguousCards": 31
+      "cards": 119,
+      "mapped": 81,
+      "ambiguousCards": 36
     },
     {
       "setId": "mee",
@@ -577,8 +577,8 @@
       "groupId": 2420,
       "groupName": "SM - Unbroken Bonds",
       "score": 194,
-      "cards": 234,
-      "mapped": 234,
+      "cards": 235,
+      "mapped": 235,
       "ambiguousCards": 0
     },
     {
@@ -587,7 +587,7 @@
       "groupId": 2409,
       "groupName": "Detective Pikachu",
       "score": 140,
-      "cards": 19,
+      "cards": 18,
       "mapped": 18,
       "ambiguousCards": 0
     },
@@ -1342,36 +1342,6 @@
       "ambiguousCards": 0
     },
     {
-      "setId": "ex12",
-      "setName": "Legend Maker",
-      "groupId": 1378,
-      "groupName": "EX Legend Maker",
-      "score": 114,
-      "cards": 93,
-      "mapped": 93,
-      "ambiguousCards": 0
-    },
-    {
-      "setId": "ex11",
-      "setName": "Delta Species",
-      "groupId": 1429,
-      "groupName": "EX Delta Species",
-      "score": 114,
-      "cards": 114,
-      "mapped": 114,
-      "ambiguousCards": 0
-    },
-    {
-      "setId": "ex10",
-      "setName": "Unseen Forces",
-      "groupId": 1398,
-      "groupName": "EX Unseen Forces",
-      "score": 114,
-      "cards": 117,
-      "mapped": 117,
-      "ambiguousCards": 0
-    },
-    {
       "setId": "pop2",
       "setName": "POP Series 2",
       "groupId": 1447,
@@ -1649,6 +1619,36 @@
       "score": 148,
       "cards": 102,
       "mapped": 101,
+      "ambiguousCards": 0
+    },
+    {
+      "setId": "ex11",
+      "setName": "Delta Species",
+      "groupId": 1429,
+      "groupName": "EX Delta Species",
+      "score": 86,
+      "cards": 114,
+      "mapped": 114,
+      "ambiguousCards": 0
+    },
+    {
+      "setId": "ex12",
+      "setName": "Legend Maker",
+      "groupId": 1378,
+      "groupName": "EX Legend Maker",
+      "score": 86,
+      "cards": 93,
+      "mapped": 93,
+      "ambiguousCards": 0
+    },
+    {
+      "setId": "ex10",
+      "setName": "Unseen Forces",
+      "groupId": 1398,
+      "groupName": "EX Unseen Forces",
+      "score": 86,
+      "cards": 117,
+      "mapped": 117,
       "ambiguousCards": 0
     }
   ],
@@ -2361,21 +2361,6 @@
       }
     },
     {
-      "setId": "exu",
-      "setName": "Unseen Forces Unown Collection",
-      "releaseDate": "2005-08-22",
-      "best": {
-        "groupId": 1398,
-        "name": "EX Unseen Forces",
-        "score": 57
-      },
-      "second": {
-        "groupId": 1374,
-        "name": "Legendary Collection",
-        "score": 14
-      }
-    },
-    {
       "setId": "tk-ex-latia",
       "setName": "EX trainer Kit (Latias)",
       "releaseDate": "2004-07-01",
@@ -2508,6 +2493,21 @@
         "groupId": 1451,
         "name": "XY Promos",
         "score": 24
+      }
+    },
+    {
+      "setId": "exu",
+      "setName": "Unseen Forces Unown Collection",
+      "releaseDate": "",
+      "best": {
+        "groupId": 1398,
+        "name": "EX Unseen Forces",
+        "score": 29
+      },
+      "second": {
+        "groupId": 1374,
+        "name": "Legendary Collection",
+        "score": 14
       }
     }
   ],
@@ -136995,6 +136995,44 @@
       "confidence": "exact-number+name"
     },
     {
+      "printingId": "pokemon:en:mep-115",
+      "cardId": "mep-115",
+      "setId": "mep",
+      "setName": "MEP Black Star Promos",
+      "collectionNumber": "115",
+      "name": "Spritzee",
+      "groupId": 24451,
+      "groupName": "ME: Mega Evolution Promo",
+      "groupAbbreviation": "MEP",
+      "productId": 732591,
+      "productName": "Spritzee - 115 (Cosmos Holo)",
+      "productNumber": "115",
+      "productUrl": "https://www.tcgplayer.com/product/732591/pokemon-me-mega-evolution-promo-spritzee-115-cosmos-holo",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732591_200w.jpg",
+      "rarity": "Promo",
+      "sourceLanguage": "en",
+      "confidence": "exact-number+name"
+    },
+    {
+      "printingId": "pokemon:en:mep-116",
+      "cardId": "mep-116",
+      "setId": "mep",
+      "setName": "MEP Black Star Promos",
+      "collectionNumber": "116",
+      "name": "Seel",
+      "groupId": 24451,
+      "groupName": "ME: Mega Evolution Promo",
+      "groupAbbreviation": "MEP",
+      "productId": 731807,
+      "productName": "Seel - 116 (Cosmos Holo)",
+      "productNumber": "116",
+      "productUrl": "https://www.tcgplayer.com/product/731807/pokemon-me-mega-evolution-promo-seel-116-cosmos-holo",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/731807_200w.jpg",
+      "rarity": "Promo",
+      "sourceLanguage": "en",
+      "confidence": "exact-number+name"
+    },
+    {
       "printingId": "pokemon:en:neo1-1",
       "cardId": "neo1-1",
       "setId": "neo1",
@@ -159242,6 +159280,25 @@
       "rarity": "Ultra Rare",
       "sourceLanguage": "en",
       "confidence": "exact-number+name"
+    },
+    {
+      "printingId": "pokemon:en:sm10-195a",
+      "cardId": "sm10-195a",
+      "setId": "sm10",
+      "setName": "Unbroken Bonds",
+      "collectionNumber": "195a",
+      "name": "Dedenne GX",
+      "groupId": 2420,
+      "groupName": "SM - Unbroken Bonds",
+      "groupAbbreviation": "SM10",
+      "productId": 189156,
+      "productName": "Dedenne GX",
+      "productNumber": "57",
+      "productUrl": "https://www.tcgplayer.com/product/189156/pokemon-sm-unbroken-bonds-dedenne-gx",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/189156_200w.jpg",
+      "rarity": "Ultra Rare",
+      "sourceLanguage": "en",
+      "confidence": "exact-name+numbered-product"
     },
     {
       "printingId": "pokemon:en:sm10-196",

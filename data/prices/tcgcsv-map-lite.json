@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "TCGCSV / TCGplayer",
-  "updatedAt": "2026-12-06T14:41:00.555Z",
+  "updatedAt": "2026-12-13T20:20:07.230Z",
   "cards": {
     "pokemon:en:30th-001": [
       24722,
@@ -28315,6 +28315,14 @@
       24451,
       713259
     ],
+    "pokemon:en:mep-115": [
+      24451,
+      732591
+    ],
+    "pokemon:en:mep-116": [
+      24451,
+      731807
+    ],
     "pokemon:en:neo1-1": [
       1396,
       83534
@@ -32998,6 +33006,10 @@
     "pokemon:en:sm10-195": [
       2420,
       189158
+    ],
+    "pokemon:en:sm10-195a": [
+      2420,
+      189156
     ],
     "pokemon:en:sm10-196": [
       2420,
