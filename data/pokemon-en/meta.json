@@ -3,10 +3,10 @@
   "game": "pokemon",
   "language": "en",
   "source": "TCGdex",
-  "updatedAt": "2026-12-08T14:26:39.694Z",
+  "updatedAt": "2026-12-15T23:06:23.935Z",
   "sets": 221,
   "cards": 23919,
-  "failedSets": 4,
+  "failedSets": 0,
   "fallbackSets": 0,
   "emptySets": 4
 }
