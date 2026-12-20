@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T23:10:39.129Z",
+  "generatedAt": "2026-12-20T13:49:03.148Z",
   "catalogs": [
     {
       "name": "pokemon-it",
-      "updatedAt": "2026-12-08T14:26:39.694Z",
+      "updatedAt": "2026-12-15T23:06:23.935Z",
       "sets": 194,
       "cards": 21780,
       "primaryImages": 20218,
@@ -20,7 +20,7 @@
     },
     {
       "name": "pokemon-en",
-      "updatedAt": "2026-12-08T14:26:39.694Z",
+      "updatedAt": "2026-12-15T23:06:23.935Z",
       "sets": 221,
       "cards": 23919,
       "primaryImages": 22131,
@@ -52,7 +52,7 @@
     },
     {
       "name": "pokemon-ja",
-      "updatedAt": "2026-12-08T14:26:39.694Z",
+      "updatedAt": "2026-12-15T23:06:23.935Z",
       "sets": 204,
       "cards": 13361,
       "primaryImages": 4010,
@@ -464,7 +464,7 @@
     },
     {
       "name": "pokemon-zh-tw",
-      "updatedAt": "2026-12-08T14:26:39.694Z",
+      "updatedAt": "2026-12-15T23:06:23.935Z",
       "sets": 98,
       "cards": 7436,
       "primaryImages": 2146,
@@ -551,7 +551,7 @@
     },
     {
       "name": "pokemon-zh-cn",
-      "updatedAt": "2026-12-08T14:26:39.694Z",
+      "updatedAt": "2026-12-15T23:06:23.935Z",
       "sets": 56,
       "cards": 877,
       "primaryImages": 0,
@@ -803,7 +803,7 @@
     },
     {
       "name": "yugioh",
-      "updatedAt": "2026-12-09T17:22:59.802Z",
+      "updatedAt": "2026-12-16T14:53:10.465Z",
       "sets": 1040,
       "cards": 45048,
       "primaryImages": 45048,
@@ -841,7 +841,7 @@
   ],
   "yugiohMirroredImages": 45048,
   "yugiohPrintings": 45048,
-  "pricePoints": 203605,
+  "pricePoints": 220656,
   "tcgcsv": {
     "mappedCards": 18838,
     "mappedSets": 164,
@@ -852,14 +852,14 @@
     "version": 1,
     "source": "TCGCSV / TCGplayer",
     "archiveStart": "2024-02-08",
-    "updatedAt": "2026-12-13T21:58:15.417Z",
+    "updatedAt": "2026-12-20T12:39:52.453Z",
     "targetDates": 76,
-    "completedDates": 463,
+    "completedDates": 470,
     "remainingDates": 0,
     "failedDates": 0,
     "mappedCards": 18838,
     "groups": 158,
-    "lastProcessed": "2026-12-03",
+    "lastProcessed": "2026-12-10",
     "nextDate": null,
     "archiveLagDays": 10
   },
