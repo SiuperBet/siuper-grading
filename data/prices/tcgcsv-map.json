@@ -2,7 +2,7 @@
   "version": 1,
   "source": "TCGCSV / TCGplayer",
   "categoryId": 3,
-  "updatedAt": "2026-12-13T20:20:07.230Z",
+  "updatedAt": "2026-12-20T11:07:42.260Z",
   "groups": 222,
   "sets": 221,
   "mappedSets": 164,
@@ -1342,6 +1342,36 @@
       "ambiguousCards": 0
     },
     {
+      "setId": "ex12",
+      "setName": "Legend Maker",
+      "groupId": 1378,
+      "groupName": "EX Legend Maker",
+      "score": 114,
+      "cards": 93,
+      "mapped": 93,
+      "ambiguousCards": 0
+    },
+    {
+      "setId": "ex11",
+      "setName": "Delta Species",
+      "groupId": 1429,
+      "groupName": "EX Delta Species",
+      "score": 114,
+      "cards": 114,
+      "mapped": 114,
+      "ambiguousCards": 0
+    },
+    {
+      "setId": "ex10",
+      "setName": "Unseen Forces",
+      "groupId": 1398,
+      "groupName": "EX Unseen Forces",
+      "score": 114,
+      "cards": 117,
+      "mapped": 117,
+      "ambiguousCards": 0
+    },
+    {
       "setId": "pop2",
       "setName": "POP Series 2",
       "groupId": 1447,
@@ -1619,36 +1649,6 @@
       "score": 148,
       "cards": 102,
       "mapped": 101,
-      "ambiguousCards": 0
-    },
-    {
-      "setId": "ex11",
-      "setName": "Delta Species",
-      "groupId": 1429,
-      "groupName": "EX Delta Species",
-      "score": 86,
-      "cards": 114,
-      "mapped": 114,
-      "ambiguousCards": 0
-    },
-    {
-      "setId": "ex12",
-      "setName": "Legend Maker",
-      "groupId": 1378,
-      "groupName": "EX Legend Maker",
-      "score": 86,
-      "cards": 93,
-      "mapped": 93,
-      "ambiguousCards": 0
-    },
-    {
-      "setId": "ex10",
-      "setName": "Unseen Forces",
-      "groupId": 1398,
-      "groupName": "EX Unseen Forces",
-      "score": 86,
-      "cards": 117,
-      "mapped": 117,
       "ambiguousCards": 0
     }
   ],
@@ -2361,6 +2361,21 @@
       }
     },
     {
+      "setId": "exu",
+      "setName": "Unseen Forces Unown Collection",
+      "releaseDate": "2005-08-22",
+      "best": {
+        "groupId": 1398,
+        "name": "EX Unseen Forces",
+        "score": 57
+      },
+      "second": {
+        "groupId": 1374,
+        "name": "Legendary Collection",
+        "score": 14
+      }
+    },
+    {
       "setId": "tk-ex-latia",
       "setName": "EX trainer Kit (Latias)",
       "releaseDate": "2004-07-01",
@@ -2493,21 +2508,6 @@
         "groupId": 1451,
         "name": "XY Promos",
         "score": 24
-      }
-    },
-    {
-      "setId": "exu",
-      "setName": "Unseen Forces Unown Collection",
-      "releaseDate": "",
-      "best": {
-        "groupId": 1398,
-        "name": "EX Unseen Forces",
-        "score": 29
-      },
-      "second": {
-        "groupId": 1374,
-        "name": "Legendary Collection",
-        "score": 14
       }
     }
   ],
