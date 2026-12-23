@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source": "YGOCDB",
-  "updatedAt": "2026-12-09T18:52:52.917Z",
-  "md5": "\"0eb4cf1a74183e17235b49e454af8bab\"",
-  "cards": 14453,
+  "updatedAt": "2026-12-23T12:13:26.761Z",
+  "md5": "\"699d7cb39b155d09eeacee279aea0ff4\"",
+  "cards": 14488,
   "aliases": {
     "483": {
       "cid": 21470,
@@ -326686,6 +326686,636 @@
           "date": "2026-05-16",
           "pack": "混沌原初"
         }
+      }
+    },
+    "100200300": {
+      "cid": 24189,
+      "enName": "",
+      "jpName": "神を呼ぶ三銃士",
+      "jpRuby": "かみをよぶさんじゅうし",
+      "zhName": "呼唤神的三铳士",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-21",
+          "pack": "Vジャンプ 2027年 2月号 付録カード"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275001": {
+      "cid": 24058,
+      "enName": "",
+      "jpName": "王の記憶－オベリスクの巨神兵",
+      "jpRuby": "ファラオのきおく－オベリスクのきょしんへい",
+      "zhName": "王之记忆-欧贝利斯克之巨神兵",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275002": {
+      "cid": 24059,
+      "enName": "",
+      "jpName": "黒金の暴竜ガンドラX",
+      "jpRuby": "くろがねのぼうりゅうガンドラクロス",
+      "zhName": "黑金的暴龙 甘多拉·交错",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275003": {
+      "cid": 24060,
+      "enName": "",
+      "jpName": "幻想の守護神官マハード",
+      "jpRuby": "げんそうのしゅごしんかんマハード",
+      "zhName": "幻想之守护神官 马哈德",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275004": {
+      "cid": 24061,
+      "enName": "",
+      "jpName": "方界雷霆",
+      "jpRuby": "ほうかいヴァジュラ",
+      "zhName": "方界雷霆",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275005": {
+      "cid": 24062,
+      "enName": "",
+      "jpName": "時空鎖",
+      "jpRuby": "タイムチェーン",
+      "zhName": "时空锁",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275006": {
+      "cid": 24063,
+      "enName": "",
+      "jpName": "強化反撃",
+      "jpRuby": "エンハンスド・カウンター",
+      "zhName": "强化反击",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275007": {
+      "cid": 24064,
+      "enName": "",
+      "jpName": "ドラゴンズ・オーブ",
+      "jpRuby": "ドラゴンズ・オーブ",
+      "zhName": "龙之宝球",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275008": {
+      "cid": 24065,
+      "enName": "",
+      "jpName": "戦士の献身",
+      "jpRuby": "せんしのけんしん",
+      "zhName": "战士的献身",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100275009": {
+      "cid": 24066,
+      "enName": "",
+      "jpName": "高速詠唱",
+      "jpRuby": "こうそくえいしょう",
+      "zhName": "高速咏唱",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "THE DARK SIDE OF DIMENSIONS －10th ANNIVERSARY－ MOVIE BOX"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100276001": {
+      "cid": 24321,
+      "enName": "",
+      "jpName": "鎌口の審判官",
+      "jpRuby": "ミンジャル・ケリ・ヘベト",
+      "zhName": "镰口之审判官",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "プロモーションパック 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100276002": {
+      "cid": 24322,
+      "enName": "",
+      "jpName": "暗黒海異",
+      "jpRuby": "ブラック・シャスタ",
+      "zhName": "暗黑海异",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "プロモーションパック 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100276003": {
+      "cid": 24323,
+      "enName": "",
+      "jpName": "四次元竜クレイデス",
+      "jpRuby": "よじげんりゅうクレイデス",
+      "zhName": "四次元龙 几里得龙",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "プロモーションパック 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100276004": {
+      "cid": 24324,
+      "enName": "",
+      "jpName": "三相の魔導兵",
+      "jpRuby": "トライアド・プロテウス",
+      "zhName": "三相之魔导兵",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "プロモーションパック 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100276005": {
+      "cid": 24325,
+      "enName": "",
+      "jpName": "千手遊び",
+      "jpRuby": "フィンガーゲーム",
+      "zhName": "千手游戏",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "プロモーションパック 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278001": {
+      "cid": 6552,
+      "enName": "",
+      "jpName": "黒犬獣バウ",
+      "jpRuby": "こくけんじゅうバウ",
+      "zhName": "黑犬兽 咆",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278002": {
+      "cid": 6557,
+      "enName": "",
+      "jpName": "冥府につづく階段",
+      "jpRuby": "めいふにつづくかいだん",
+      "zhName": "通向冥府的阶梯",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278003": {
+      "cid": 6562,
+      "enName": "",
+      "jpName": "冥王の間",
+      "jpRuby": "めいおうのま",
+      "zhName": "冥王之间",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278004": {
+      "cid": 24298,
+      "enName": "",
+      "jpName": "サイバー・シュートルーフェ",
+      "jpRuby": "サイバー・シュートルーフェ",
+      "zhName": "电子连星龙",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278005": {
+      "cid": 24299,
+      "enName": "",
+      "jpName": "サイバー・ツバーン",
+      "jpRuby": "サイバー・ツバーン",
+      "zhName": "电子长蛇龙",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278006": {
+      "cid": 24300,
+      "enName": "",
+      "jpName": "サイバー・アルナイル",
+      "jpRuby": "サイバー・アルナイル",
+      "zhName": "电子天辉龙",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278007": {
+      "cid": 24301,
+      "enName": "",
+      "jpName": "サイバー・アルサーフィ",
+      "jpRuby": "サイバー・アルサーフィ",
+      "zhName": "电子三足龙",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278008": {
+      "cid": 24302,
+      "enName": "",
+      "jpName": "インフェルニティ・スピアベアラー",
+      "jpRuby": "インフェルニティ・スピアベアラー",
+      "zhName": "永火持枪者",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278009": {
+      "cid": 24303,
+      "enName": "",
+      "jpName": "インフェルニティ・シールドベアラー",
+      "jpRuby": "インフェルニティ・シールドベアラー",
+      "zhName": "永火持盾者",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278010": {
+      "cid": 24304,
+      "enName": "",
+      "jpName": "煉獄龍 オーガ・ドラグーン・零式",
+      "jpRuby": "れんごくりゅう　オーガ・ドラグーン・ゼロ",
+      "zhName": "炼狱龙 食人魔龙鬼·零式",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278011": {
+      "cid": 24305,
+      "enName": "",
+      "jpName": "煉獄の零門",
+      "jpRuby": "れんごくのゼロ・ゲート",
+      "zhName": "炼狱的零门",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278012": {
+      "cid": 24306,
+      "enName": "",
+      "jpName": "レインボー・スパイダー",
+      "jpRuby": "レインボー・スパイダー",
+      "zhName": "彩虹蜘蛛",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278013": {
+      "cid": 24307,
+      "enName": "",
+      "jpName": "ビートル・ガードナー",
+      "jpRuby": "ビートル・ガードナー",
+      "zhName": "甲虫守卫者",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278014": {
+      "cid": 24308,
+      "enName": "",
+      "jpName": "スパイダー・イート・スパイダー",
+      "jpRuby": "スパイダー・イート・スパイダー",
+      "zhName": "食蛛之蛛",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278015": {
+      "cid": 24309,
+      "enName": "",
+      "jpName": "白の繁栄",
+      "jpRuby": "ホワイト・プロスペリティ",
+      "zhName": "白之繁荣",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278016": {
+      "cid": 24310,
+      "enName": "",
+      "jpName": "白の悪夢",
+      "jpRuby": "ホワイト・ナイトメア",
+      "zhName": "白之噩梦",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278017": {
+      "cid": 24311,
+      "enName": "",
+      "jpName": "白の防衛線",
+      "jpRuby": "ホワイト・ライン",
+      "zhName": "白之防卫线",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278018": {
+      "cid": 24312,
+      "enName": "",
+      "jpName": "古の竜の巫女",
+      "jpRuby": "いにしえのりゅうのみこ",
+      "zhName": "古代龙的巫女",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278019": {
+      "cid": 24313,
+      "enName": "",
+      "jpName": "エンディミオンの懐剣ローグ",
+      "jpRuby": "エンディミオンのかいけんローグ",
+      "zhName": "恩底弥翁的怀剑 罗格",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100278020": {
+      "cid": 24314,
+      "enName": "",
+      "jpName": "ラメイソンの守り手ジュノン",
+      "jpRuby": "ラメイソンのまもりてジュノン",
+      "zhName": "拉迈松的守卫者 朱诺",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-19",
+          "pack": "PREMIUM PACK 2027"
+        },
+        "en": null,
+        "sc": null
       }
     }
   }
