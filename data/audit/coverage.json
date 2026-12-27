@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T13:49:03.148Z",
+  "generatedAt": "2026-12-27T14:49:40.590Z",
   "catalogs": [
     {
       "name": "pokemon-it",
-      "updatedAt": "2026-12-15T23:06:23.935Z",
+      "updatedAt": "2026-12-22T10:13:43.248Z",
       "sets": 194,
       "cards": 21780,
       "primaryImages": 20218,
@@ -20,7 +20,7 @@
     },
     {
       "name": "pokemon-en",
-      "updatedAt": "2026-12-15T23:06:23.935Z",
+      "updatedAt": "2026-12-22T10:13:43.248Z",
       "sets": 221,
       "cards": 23919,
       "primaryImages": 22131,
@@ -52,7 +52,7 @@
     },
     {
       "name": "pokemon-ja",
-      "updatedAt": "2026-12-15T23:06:23.935Z",
+      "updatedAt": "2026-12-22T10:13:43.248Z",
       "sets": 204,
       "cards": 13361,
       "primaryImages": 4010,
@@ -464,7 +464,7 @@
     },
     {
       "name": "pokemon-zh-tw",
-      "updatedAt": "2026-12-15T23:06:23.935Z",
+      "updatedAt": "2026-12-22T10:13:43.248Z",
       "sets": 98,
       "cards": 7436,
       "primaryImages": 2146,
@@ -551,7 +551,7 @@
     },
     {
       "name": "pokemon-zh-cn",
-      "updatedAt": "2026-12-15T23:06:23.935Z",
+      "updatedAt": "2026-12-22T10:13:43.248Z",
       "sets": 56,
       "cards": 877,
       "primaryImages": 0,
@@ -803,7 +803,7 @@
     },
     {
       "name": "yugioh",
-      "updatedAt": "2026-12-16T14:53:10.465Z",
+      "updatedAt": "2026-12-23T10:56:12.927Z",
       "sets": 1040,
       "cards": 45048,
       "primaryImages": 45048,
@@ -852,14 +852,14 @@
     "version": 1,
     "source": "TCGCSV / TCGplayer",
     "archiveStart": "2024-02-08",
-    "updatedAt": "2026-12-20T12:39:52.453Z",
-    "targetDates": 76,
-    "completedDates": 470,
+    "updatedAt": "2026-12-27T13:41:45.720Z",
+    "targetDates": 77,
+    "completedDates": 477,
     "remainingDates": 0,
     "failedDates": 0,
     "mappedCards": 18838,
     "groups": 158,
-    "lastProcessed": "2026-12-10",
+    "lastProcessed": "2026-12-17",
     "nextDate": null,
     "archiveLagDays": 10
   },
