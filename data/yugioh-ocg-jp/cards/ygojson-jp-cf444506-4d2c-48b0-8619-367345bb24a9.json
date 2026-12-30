@@ -23,7 +23,7 @@
     "rank": null,
     "link": null,
     "atk": 3000,
-    "def": 2000,
+    "def": 3000,
     "image": "https://ms.yugipedia.com//2/24/PerformapalOddEyesMetalClaw-YS01-JP-UR.png",
     "imageHigh": "https://ms.yugipedia.com//2/24/PerformapalOddEyesMetalClaw-YS01-JP-UR.png",
     "imageReference": "https://images.ygoprodeck.com/images/cards/65029288.jpg",
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "95995968-bb28-4244-9452-3f53dfdee40d",
     "sourceSetId": "cf444506-4d2c-48b0-8619-367345bb24a9",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

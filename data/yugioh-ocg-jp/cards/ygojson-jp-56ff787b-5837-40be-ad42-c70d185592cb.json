@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:jp:cef3e070-48ce-4b1a-bdc9-f6251b8e3ef2:unlimited",
-    "cardId": "74677427",
+    "cardId": "74677422",
     "printingId": "yugioh-ocg:jp:cef3e070-48ce-4b1a-bdc9-f6251b8e3ef2:unlimited",
     "game": "yugioh",
     "name": "真紅眼の黒竜",
@@ -16,7 +16,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "74677427",
+    "passcode": "74677422",
     "type": "monster",
     "attribute": "dark",
     "level": 7,
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "cef3e070-48ce-4b1a-bdc9-f6251b8e3ef2",
     "sourceSetId": "56ff787b-5837-40be-ad42-c70d185592cb",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

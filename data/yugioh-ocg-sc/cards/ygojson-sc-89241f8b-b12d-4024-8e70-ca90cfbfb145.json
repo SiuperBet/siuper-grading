@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:sc:963e89f7-e254-4921-a194-48184cd55383:unlimited",
-    "cardId": "101305001",
+    "cardId": "98684220",
     "printingId": "yugioh-ocg:sc:963e89f7-e254-4921-a194-48184cd55383:unlimited",
     "game": "yugioh",
     "name": "超魔剑士 黑暗混沌",
@@ -16,7 +16,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305001",
+    "passcode": "98684220",
     "type": "monster",
     "attribute": "dark",
     "level": 8,
@@ -33,11 +33,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "963e89f7-e254-4921-a194-48184cd55383",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:58eb303b-6a38-48b6-b354-f300db8778c7:unlimited",
-    "cardId": "101305002",
+    "cardId": "24088928",
     "printingId": "yugioh-ocg:sc:58eb303b-6a38-48b6-b354-f300db8778c7:unlimited",
     "game": "yugioh",
     "name": "混沌之魔王－骷髅恶魔",
@@ -52,7 +52,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305002",
+    "passcode": "24088928",
     "type": "monster",
     "attribute": "dark",
     "level": 6,
@@ -69,11 +69,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "58eb303b-6a38-48b6-b354-f300db8778c7",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:939907c8-b879-42b9-8ac2-aa5c3b7319a2:unlimited",
-    "cardId": "101305003",
+    "cardId": "50073633",
     "printingId": "yugioh-ocg:sc:939907c8-b879-42b9-8ac2-aa5c3b7319a2:unlimited",
     "game": "yugioh",
     "name": "精灵圣贤者",
@@ -88,7 +88,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305003",
+    "passcode": "50073633",
     "type": "monster",
     "attribute": "light",
     "level": 4,
@@ -105,11 +105,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "939907c8-b879-42b9-8ac2-aa5c3b7319a2",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:f795cd8b-e2a3-4d3f-b62a-1aea9daaaab5:unlimited",
-    "cardId": "101305004",
+    "cardId": "97462632",
     "printingId": "yugioh-ocg:sc:f795cd8b-e2a3-4d3f-b62a-1aea9daaaab5:unlimited",
     "game": "yugioh",
     "name": "咕里佛",
@@ -124,7 +124,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305004",
+    "passcode": "97462632",
     "type": "monster",
     "attribute": "dark",
     "level": 1,
@@ -141,11 +141,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "f795cd8b-e2a3-4d3f-b62a-1aea9daaaab5",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:1e72dc35-5ccd-42db-9b29-8fb17c58b355:unlimited",
-    "cardId": "101305005",
+    "cardId": "23856331",
     "printingId": "yugioh-ocg:sc:1e72dc35-5ccd-42db-9b29-8fb17c58b355:unlimited",
     "game": "yugioh",
     "name": "劫火之三幻魔－神炎皇乌利亚",
@@ -160,7 +160,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305005",
+    "passcode": "23856331",
     "type": "monster",
     "attribute": "fire",
     "level": 10,
@@ -177,11 +177,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "1e72dc35-5ccd-42db-9b29-8fb17c58b355",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:659a1cb7-fb7a-4961-9829-cda687964a80:unlimited",
-    "cardId": "101305006",
+    "cardId": "50251045",
     "printingId": "yugioh-ocg:sc:659a1cb7-fb7a-4961-9829-cda687964a80:unlimited",
     "game": "yugioh",
     "name": "罪祸之三幻魔－降雷皇哈蒙",
@@ -196,7 +196,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305006",
+    "passcode": "50251045",
     "type": "monster",
     "attribute": "light",
     "level": 10,
@@ -213,11 +213,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "659a1cb7-fb7a-4961-9829-cda687964a80",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:6d786d8e-58e2-41c9-9b6e-4c6bcffe0cb6:unlimited",
-    "cardId": "101305007",
+    "cardId": "96345184",
     "printingId": "yugioh-ocg:sc:6d786d8e-58e2-41c9-9b6e-4c6bcffe0cb6:unlimited",
     "game": "yugioh",
     "name": "无穷之三幻魔－幻魔皇拉比艾尔",
@@ -232,7 +232,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305007",
+    "passcode": "96345184",
     "type": "monster",
     "attribute": "dark",
     "level": 10,
@@ -249,11 +249,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "6d786d8e-58e2-41c9-9b6e-4c6bcffe0cb6",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:4bffb541-8d9d-443e-9b4e-df3a2c05a6cd:unlimited",
-    "cardId": "101305008",
+    "cardId": "22734799",
     "printingId": "yugioh-ocg:sc:4bffb541-8d9d-443e-9b4e-df3a2c05a6cd:unlimited",
     "game": "yugioh",
     "name": "三幻魔操世者",
@@ -268,7 +268,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305008",
+    "passcode": "22734799",
     "type": "monster",
     "attribute": "light",
     "level": 8,
@@ -285,11 +285,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "4bffb541-8d9d-443e-9b4e-df3a2c05a6cd",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:3c19cb3f-e6ac-4dea-a798-9567a2db013e:unlimited",
-    "cardId": "101305009",
+    "cardId": "59138498",
     "printingId": "yugioh-ocg:sc:3c19cb3f-e6ac-4dea-a798-9567a2db013e:unlimited",
     "game": "yugioh",
     "name": "三幻魔殉教者",
@@ -304,7 +304,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305009",
+    "passcode": "59138498",
     "type": "monster",
     "attribute": "dark",
     "level": 1,
@@ -321,11 +321,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "3c19cb3f-e6ac-4dea-a798-9567a2db013e",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:d2504a51-0434-4435-8805-4f23c1704b18:unlimited",
-    "cardId": "101305023",
+    "cardId": "18738846",
     "printingId": "yugioh-ocg:sc:d2504a51-0434-4435-8805-4f23c1704b18:unlimited",
     "game": "yugioh",
     "name": "牵星之雷后",
@@ -340,7 +340,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305023",
+    "passcode": "18738846",
     "type": "monster",
     "attribute": "light",
     "level": 7,
@@ -357,11 +357,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "d2504a51-0434-4435-8805-4f23c1704b18",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:5262083c-e9f7-4e3a-b17a-0a289aed4e11:unlimited",
-    "cardId": "101305025",
+    "cardId": "71222649",
     "printingId": "yugioh-ocg:sc:5262083c-e9f7-4e3a-b17a-0a289aed4e11:unlimited",
     "game": "yugioh",
     "name": "薄明之魔 雷拉曙",
@@ -376,7 +376,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305025",
+    "passcode": "71222649",
     "type": "monster",
     "attribute": "light",
     "level": 3,
@@ -393,11 +393,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "5262083c-e9f7-4e3a-b17a-0a289aed4e11",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:803dbeaf-fecb-450f-9950-7384ccab8db6:unlimited",
-    "cardId": "101305027",
+    "cardId": "44001993",
     "printingId": "yugioh-ocg:sc:803dbeaf-fecb-450f-9950-7384ccab8db6:unlimited",
     "game": "yugioh",
     "name": "黑色混元之魔术师 黑暗混沌",
@@ -412,7 +412,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305027",
+    "passcode": "44001993",
     "type": "monster",
     "attribute": "dark",
     "level": 8,
@@ -429,11 +429,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "803dbeaf-fecb-450f-9950-7384ccab8db6",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:5b3b60f0-ceed-40b0-9b2f-76659d56b787:unlimited",
-    "cardId": "101305028",
+    "cardId": "70405001",
     "printingId": "yugioh-ocg:sc:5b3b60f0-ceed-40b0-9b2f-76659d56b787:unlimited",
     "game": "yugioh",
     "name": "光与暗的战士 混沌士兵",
@@ -448,7 +448,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305028",
+    "passcode": "70405001",
     "type": "monster",
     "attribute": "earth",
     "level": 8,
@@ -465,11 +465,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "5b3b60f0-ceed-40b0-9b2f-76659d56b787",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:5701e76d-992a-4f28-b521-556dd52ac939:unlimited",
-    "cardId": "101305036",
+    "cardId": "32044675",
     "printingId": "yugioh-ocg:sc:5701e76d-992a-4f28-b521-556dd52ac939:unlimited",
     "game": "yugioh",
     "name": "无现坏收 无之获取者",
@@ -484,7 +484,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305036",
+    "passcode": "32044675",
     "type": "monster",
     "attribute": "dark",
     "level": 8,
@@ -501,11 +501,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "5701e76d-992a-4f28-b521-556dd52ac939",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:f4dd29a7-2204-4380-b17e-edc045cb1328:unlimited",
-    "cardId": "101305042",
+    "cardId": "30109445",
     "printingId": "yugioh-ocg:sc:f4dd29a7-2204-4380-b17e-edc045cb1328:unlimited",
     "game": "yugioh",
     "name": "小丑戏帮 朵莉诗",
@@ -520,7 +520,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305042",
+    "passcode": "30109445",
     "type": "monster",
     "attribute": "light",
     "level": null,
@@ -537,11 +537,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "f4dd29a7-2204-4380-b17e-edc045cb1328",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:6c43840a-4b5f-4038-9c4f-1173ceef886b:unlimited",
-    "cardId": "101305043",
+    "cardId": "7594154",
     "printingId": "yugioh-ocg:sc:6c43840a-4b5f-4038-9c4f-1173ceef886b:unlimited",
     "game": "yugioh",
     "name": "禅那乃追傩戏姬",
@@ -556,7 +556,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305043",
+    "passcode": "7594154",
     "type": "monster",
     "attribute": "dark",
     "level": null,
@@ -573,11 +573,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "6c43840a-4b5f-4038-9c4f-1173ceef886b",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:29121bdf-ecc5-47a3-81cc-5b5aa2ae585b:unlimited",
-    "cardId": "101305044",
+    "cardId": "33599853",
     "printingId": "yugioh-ocg:sc:29121bdf-ecc5-47a3-81cc-5b5aa2ae585b:unlimited",
     "game": "yugioh",
     "name": "光与暗的仪式",
@@ -592,7 +592,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305044",
+    "passcode": "33599853",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -609,11 +609,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "29121bdf-ecc5-47a3-81cc-5b5aa2ae585b",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:90a1c197-4b8e-4eac-b02d-4009190fa61c:unlimited",
-    "cardId": "101305045",
+    "cardId": "75983808",
     "printingId": "yugioh-ocg:sc:90a1c197-4b8e-4eac-b02d-4009190fa61c:unlimited",
     "game": "yugioh",
     "name": "混沌魔术箱",
@@ -628,7 +628,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305045",
+    "passcode": "75983808",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -645,11 +645,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "90a1c197-4b8e-4eac-b02d-4009190fa61c",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:44b2ad80-4d54-449c-a5fc-485c8c016a93:unlimited",
-    "cardId": "101305046",
+    "cardId": "2372506",
     "printingId": "yugioh-ocg:sc:44b2ad80-4d54-449c-a5fc-485c8c016a93:unlimited",
     "game": "yugioh",
     "name": "混沌礼帽",
@@ -664,7 +664,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305046",
+    "passcode": "2372506",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -681,11 +681,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "44b2ad80-4d54-449c-a5fc-485c8c016a93",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:f6d48362-27f9-4a8d-8bcc-8ed3884ba077:unlimited",
-    "cardId": "101305047",
+    "cardId": "38776201",
     "printingId": "yugioh-ocg:sc:f6d48362-27f9-4a8d-8bcc-8ed3884ba077:unlimited",
     "game": "yugioh",
     "name": "三幻魔解放",
@@ -700,7 +700,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305047",
+    "passcode": "38776201",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -717,11 +717,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "f6d48362-27f9-4a8d-8bcc-8ed3884ba077",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:fbb366c9-cc3b-44a4-ad65-6d983cf0416b:unlimited",
-    "cardId": "101305048",
+    "cardId": "65861210",
     "printingId": "yugioh-ocg:sc:fbb366c9-cc3b-44a4-ad65-6d983cf0416b:unlimited",
     "game": "yugioh",
     "name": "三幻魔之失乐园",
@@ -736,7 +736,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305048",
+    "passcode": "65861210",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -753,11 +753,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "fbb366c9-cc3b-44a4-ad65-6d983cf0416b",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:8d82f45f-35f4-45e2-a989-ec5e75ddc168:unlimited",
-    "cardId": "101305049",
+    "cardId": "1259915",
     "printingId": "yugioh-ocg:sc:8d82f45f-35f4-45e2-a989-ec5e75ddc168:unlimited",
     "game": "yugioh",
     "name": "三幻魔之霹雳",
@@ -772,7 +772,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305049",
+    "passcode": "1259915",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -789,11 +789,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "8d82f45f-35f4-45e2-a989-ec5e75ddc168",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:7b6b7895-22ea-478a-b8b7-e56812721f35:unlimited",
-    "cardId": "101305060",
+    "cardId": "61082944",
     "printingId": "yugioh-ocg:sc:7b6b7895-22ea-478a-b8b7-e56812721f35:unlimited",
     "game": "yugioh",
     "name": "灵力回复药",
@@ -808,7 +808,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305060",
+    "passcode": "61082944",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -825,11 +825,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "7b6b7895-22ea-478a-b8b7-e56812721f35",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:603f84d2-9f49-413c-830b-5a96f551f111:unlimited",
-    "cardId": "101305064",
+    "cardId": "97254001",
     "printingId": "yugioh-ocg:sc:603f84d2-9f49-413c-830b-5a96f551f111:unlimited",
     "game": "yugioh",
     "name": "夏",
@@ -844,7 +844,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305064",
+    "passcode": "97254001",
     "type": "spell",
     "attribute": "",
     "level": null,
@@ -861,11 +861,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "603f84d2-9f49-413c-830b-5a96f551f111",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:634a3d37-b6de-4afb-b9eb-2d0c36d13260:unlimited",
-    "cardId": "101305065",
+    "cardId": "24749710",
     "printingId": "yugioh-ocg:sc:634a3d37-b6de-4afb-b9eb-2d0c36d13260:unlimited",
     "game": "yugioh",
     "name": "双心切换",
@@ -880,7 +880,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305065",
+    "passcode": "24749710",
     "type": "trap",
     "attribute": "",
     "level": null,
@@ -897,11 +897,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "634a3d37-b6de-4afb-b9eb-2d0c36d13260",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:0e96791a-0a22-4940-b37c-33efabbf3d98:unlimited",
-    "cardId": "101305066",
+    "cardId": "50147815",
     "printingId": "yugioh-ocg:sc:0e96791a-0a22-4940-b37c-33efabbf3d98:unlimited",
     "game": "yugioh",
     "name": "三幻魔合杀",
@@ -916,7 +916,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305066",
+    "passcode": "50147815",
     "type": "trap",
     "attribute": "",
     "level": null,
@@ -933,11 +933,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "0e96791a-0a22-4940-b37c-33efabbf3d98",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:fdd14065-ebcc-4d22-8070-858501b24abb:unlimited",
-    "cardId": "101305067",
+    "cardId": "86132414",
     "printingId": "yugioh-ocg:sc:fdd14065-ebcc-4d22-8070-858501b24abb:unlimited",
     "game": "yugioh",
     "name": "三幻魔之神渊",
@@ -952,7 +952,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305067",
+    "passcode": "86132414",
     "type": "trap",
     "attribute": "",
     "level": null,
@@ -969,11 +969,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "fdd14065-ebcc-4d22-8070-858501b24abb",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:975f874f-b917-487e-bebd-d1394d57e8fc:unlimited",
-    "cardId": "101305076",
+    "cardId": "84031736",
     "printingId": "yugioh-ocg:sc:975f874f-b917-487e-bebd-d1394d57e8fc:unlimited",
     "game": "yugioh",
     "name": "小丑戏帮《终演》",
@@ -988,7 +988,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305076",
+    "passcode": "84031736",
     "type": "trap",
     "attribute": "",
     "level": null,
@@ -1005,11 +1005,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "975f874f-b917-487e-bebd-d1394d57e8fc",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:0200b359-b488-4a71-803e-9f8ed7147cb1:unlimited",
-    "cardId": "101305077",
+    "cardId": "10529441",
     "printingId": "yugioh-ocg:sc:0200b359-b488-4a71-803e-9f8ed7147cb1:unlimited",
     "game": "yugioh",
     "name": "呜呼落穴",
@@ -1024,7 +1024,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305077",
+    "passcode": "10529441",
     "type": "trap",
     "attribute": "",
     "level": null,
@@ -1041,11 +1041,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "0200b359-b488-4a71-803e-9f8ed7147cb1",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:dd2af86a-3fb1-4fb3-8c8a-601f558daca3:unlimited",
-    "cardId": "101305078",
+    "cardId": "47914440",
     "printingId": "yugioh-ocg:sc:dd2af86a-3fb1-4fb3-8c8a-601f558daca3:unlimited",
     "game": "yugioh",
     "name": "车道管制",
@@ -1060,7 +1060,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305078",
+    "passcode": "47914440",
     "type": "trap",
     "attribute": "",
     "level": null,
@@ -1077,11 +1077,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "dd2af86a-3fb1-4fb3-8c8a-601f558daca3",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:27afbab3-eef3-4753-916b-5cd10e0f17c5:unlimited",
-    "cardId": "101305029",
+    "cardId": "7894706",
     "printingId": "yugioh-ocg:sc:27afbab3-eef3-4753-916b-5cd10e0f17c5:unlimited",
     "game": "yugioh",
     "name": "混沌三幻魔",
@@ -1096,7 +1096,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305029",
+    "passcode": "7894706",
     "type": "monster",
     "attribute": "dark",
     "level": 10,
@@ -1113,11 +1113,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "27afbab3-eef3-4753-916b-5cd10e0f17c5",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:sc:7177a2bf-3e98-4a2b-8c5a-7cf772834ba2:unlimited",
-    "cardId": "101305026",
+    "cardId": "18616294",
     "printingId": "yugioh-ocg:sc:7177a2bf-3e98-4a2b-8c5a-7cf772834ba2:unlimited",
     "game": "yugioh",
     "name": "灰层",
@@ -1132,7 +1132,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "101305026",
+    "passcode": "18616294",
     "type": "monster",
     "attribute": "light",
     "level": 4,
@@ -1149,6 +1149,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "7177a2bf-3e98-4a2b-8c5a-7cf772834ba2",
     "sourceSetId": "89241f8b-b12d-4024-8e70-ca90cfbfb145",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

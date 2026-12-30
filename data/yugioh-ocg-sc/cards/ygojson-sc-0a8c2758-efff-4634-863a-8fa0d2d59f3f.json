@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:sc:eb0ffbb2-079b-4d8f-8b09-7e5811fc1233:unlimited",
-    "cardId": "38033121",
+    "cardId": "38033126",
     "printingId": "yugioh-ocg:sc:eb0ffbb2-079b-4d8f-8b09-7e5811fc1233:unlimited",
     "game": "yugioh",
     "name": "黑魔导女孩",
@@ -16,7 +16,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "38033121",
+    "passcode": "38033126",
     "type": "monster",
     "attribute": "dark",
     "level": 6,
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "eb0ffbb2-079b-4d8f-8b09-7e5811fc1233",
     "sourceSetId": "0a8c2758-efff-4634-863a-8fa0d2d59f3f",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:jp:f45cdffb-613f-46ab-9ad8-a579e3edade1:unlimited",
-    "cardId": "46986420",
+    "cardId": "46986414",
     "printingId": "yugioh-ocg:jp:f45cdffb-613f-46ab-9ad8-a579e3edade1:unlimited",
     "game": "yugioh",
     "name": "ブラック・マジシャン",
@@ -16,7 +16,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "46986420",
+    "passcode": "46986414",
     "type": "monster",
     "attribute": "dark",
     "level": 7,
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "f45cdffb-613f-46ab-9ad8-a579e3edade1",
     "sourceSetId": "7109921c-1941-4521-984a-17fe336f67f3",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

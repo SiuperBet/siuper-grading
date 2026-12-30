@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:sc:82b5ac43-2a88-41f6-9c3f-c0eca6ff1169:unlimited",
-    "cardId": "44508094",
+    "cardId": "44508095",
     "printingId": "yugioh-ocg:sc:82b5ac43-2a88-41f6-9c3f-c0eca6ff1169:unlimited",
     "game": "yugioh",
     "name": "星尘龙",
@@ -16,7 +16,7 @@
     "language": "zh-CN",
     "catalogLanguage": "ocg-sc",
     "locale": "sc",
-    "passcode": "44508094",
+    "passcode": "44508095",
     "type": "monster",
     "attribute": "wind",
     "level": 8,
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "82b5ac43-2a88-41f6-9c3f-c0eca6ff1169",
     "sourceSetId": "7f571ccb-7469-423b-a630-3d44d4601e04",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:jp:d30036e6-3925-46a7-9b45-3953e1fe43e7:unlimited",
-    "cardId": "38033121",
+    "cardId": "38033126",
     "printingId": "yugioh-ocg:jp:d30036e6-3925-46a7-9b45-3953e1fe43e7:unlimited",
     "game": "yugioh",
     "name": "ブラック・マジシャン・ガール",
@@ -16,7 +16,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "38033121",
+    "passcode": "38033126",
     "type": "monster",
     "attribute": "dark",
     "level": 6,
@@ -33,11 +33,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "d30036e6-3925-46a7-9b45-3953e1fe43e7",
     "sourceSetId": "b236749e-d5e2-408a-9ac9-915b322804e7",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:jp:7adc567a-e3c9-41f2-8f9f-32c9a9c018db:unlimited",
-    "cardId": "38033121",
+    "cardId": "38033126",
     "printingId": "yugioh-ocg:jp:7adc567a-e3c9-41f2-8f9f-32c9a9c018db:unlimited",
     "game": "yugioh",
     "name": "ブラック・マジシャン・ガール",
@@ -52,7 +52,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "38033121",
+    "passcode": "38033126",
     "type": "monster",
     "attribute": "dark",
     "level": 6,
@@ -69,6 +69,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "7adc567a-e3c9-41f2-8f9f-32c9a9c018db",
     "sourceSetId": "b236749e-d5e2-408a-9ac9-915b322804e7",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

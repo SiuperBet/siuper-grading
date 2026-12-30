@@ -23,7 +23,7 @@
     "rank": null,
     "link": null,
     "atk": 2400,
-    "def": 2800,
+    "def": 2000,
     "image": "https://ms.yugipedia.com//3/38/SuperArmoredRobotArmedBlackIronC-SJMP-JP-NPR.png",
     "imageHigh": "https://ms.yugipedia.com//3/38/SuperArmoredRobotArmedBlackIronC-SJMP-JP-NPR.png",
     "imageReference": "https://images.ygoprodeck.com/images/cards/77754169.jpg",
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "3907eaad-c4dc-4716-bb27-82cbb6563f7e",
     "sourceSetId": "c8a520d7-56d7-4f24-a945-cc9942c41dd8",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

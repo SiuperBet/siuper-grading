@@ -1,7 +1,7 @@
 [
   {
     "id": "yugioh-ocg:jp:d4230eb9-81ec-47a3-9020-950c4024312e:unlimited",
-    "cardId": "38033121",
+    "cardId": "38033126",
     "printingId": "yugioh-ocg:jp:d4230eb9-81ec-47a3-9020-950c4024312e:unlimited",
     "game": "yugioh",
     "name": "ブラック・マジシャン・ガール",
@@ -16,7 +16,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "38033121",
+    "passcode": "38033126",
     "type": "monster",
     "attribute": "dark",
     "level": 6,
@@ -33,7 +33,7 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "d4230eb9-81ec-47a3-9020-950c4024312e",
     "sourceSetId": "5718a376-97ad-4425-8e1e-c5f23a463ac2",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:jp:daa939ab-83d2-4bf5-9af5-ad302eda57ab:unlimited",
@@ -69,6 +69,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "daa939ab-83d2-4bf5-9af5-ad302eda57ab",
     "sourceSetId": "5718a376-97ad-4425-8e1e-c5f23a463ac2",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

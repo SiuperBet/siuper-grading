@@ -23,7 +23,7 @@
     "rank": null,
     "link": null,
     "atk": 1800,
-    "def": 700,
+    "def": 800,
     "image": "https://ms.yugipedia.com//5/56/PerformapalSilverClaw-VJMP-JP-UR.png",
     "imageHigh": "https://ms.yugipedia.com//5/56/PerformapalSilverClaw-VJMP-JP-UR.png",
     "imageReference": "https://images.ygoprodeck.com/images/cards/26270847.jpg",
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "0dd55efa-e2d5-4e79-88c5-d38bddebabf4",
     "sourceSetId": "fbae076a-b4d6-49d5-b105-35c34bc48226",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

@@ -23,7 +23,7 @@
     "rank": null,
     "link": null,
     "atk": 500,
-    "def": 200,
+    "def": 500,
     "image": "https://ms.yugipedia.com//8/86/InfernobleKnightRenaud-VJMP-JP-UR.png",
     "imageHigh": "https://ms.yugipedia.com//8/86/InfernobleKnightRenaud-VJMP-JP-UR.png",
     "imageReference": "https://images.ygoprodeck.com/images/cards/56824871.jpg",
@@ -33,6 +33,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "60f365cf-4636-4088-9027-83699825fd91",
     "sourceSetId": "4135effe-ae51-42d8-b0f4-f528cefab0e7",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]

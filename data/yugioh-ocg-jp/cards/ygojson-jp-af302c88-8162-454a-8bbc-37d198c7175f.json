@@ -33,7 +33,7 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "5545f762-affb-4c53-aa04-9facc4839d67",
     "sourceSetId": "af302c88-8162-454a-8bbc-37d198c7175f",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:jp:0826e161-31bb-46c2-a0dc-6f2e7414b864:unlimited",
@@ -69,11 +69,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "0826e161-31bb-46c2-a0dc-6f2e7414b864",
     "sourceSetId": "af302c88-8162-454a-8bbc-37d198c7175f",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:jp:23668ce3-8e60-418e-85fd-953162223cbb:unlimited",
-    "cardId": "46986420",
+    "cardId": "46986414",
     "printingId": "yugioh-ocg:jp:23668ce3-8e60-418e-85fd-953162223cbb:unlimited",
     "game": "yugioh",
     "name": "ブラック・マジシャン",
@@ -88,7 +88,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "46986420",
+    "passcode": "46986414",
     "type": "monster",
     "attribute": "dark",
     "level": 7,
@@ -105,11 +105,11 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "23668ce3-8e60-418e-85fd-953162223cbb",
     "sourceSetId": "af302c88-8162-454a-8bbc-37d198c7175f",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   },
   {
     "id": "yugioh-ocg:jp:6401b7c7-4e5a-4c80-9f7e-3a53b4b543d9:unlimited",
-    "cardId": "38033121",
+    "cardId": "38033126",
     "printingId": "yugioh-ocg:jp:6401b7c7-4e5a-4c80-9f7e-3a53b4b543d9:unlimited",
     "game": "yugioh",
     "name": "ブラック・マジシャン・ガール",
@@ -124,7 +124,7 @@
     "language": "ja",
     "catalogLanguage": "ocg-jp",
     "locale": "jp",
-    "passcode": "38033121",
+    "passcode": "38033126",
     "type": "monster",
     "attribute": "dark",
     "level": 6,
@@ -141,6 +141,6 @@
     "sourceId": "ygojson-v1",
     "sourcePrintingId": "6401b7c7-4e5a-4c80-9f7e-3a53b4b543d9",
     "sourceSetId": "af302c88-8162-454a-8bbc-37d198c7175f",
-    "updatedAt": "2026-12-23T12:39:14.189Z"
+    "updatedAt": "2026-12-30T13:07:07.449Z"
   }
 ]
