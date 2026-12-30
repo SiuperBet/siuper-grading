@@ -32,11 +32,11 @@
       "priceType": "set_price",
       "condition": null,
       "value": 3.24,
-      "timestamp": "2026-12-23T10:56:12.927Z",
+      "timestamp": "2026-12-30T11:16:51.092Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-23T10:56:12.927Z"
+    "updatedAt": "2026-12-30T11:16:51.092Z"
   },
   {
     "id": "yugioh:75500286:DREVENSE2:ygo-duelist-revolution-special-edition-16dt4wr:ygo-super-rare",
@@ -71,10 +71,10 @@
       "priceType": "set_price",
       "condition": null,
       "value": 4.28,
-      "timestamp": "2026-12-23T10:56:12.927Z",
+      "timestamp": "2026-12-30T11:16:51.092Z",
       "confidence": "MEDIA"
     },
     "source": "YGOPRODeck",
-    "updatedAt": "2026-12-23T10:56:12.927Z"
+    "updatedAt": "2026-12-30T11:16:51.092Z"
   }
 ]
