@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source": "YGOCDB",
-  "updatedAt": "2026-12-23T12:13:26.761Z",
-  "md5": "\"699d7cb39b155d09eeacee279aea0ff4\"",
-  "cards": 14488,
+  "updatedAt": "2026-12-30T12:46:21.493Z",
+  "md5": "\"f8d23e365c198fcc10e8c0721b157636\"",
+  "cards": 14490,
   "aliases": {
     "483": {
       "cid": 21470,
@@ -954,7 +954,7 @@
       "jpName": "黒魔導強化",
       "jpRuby": "マジック・エクスパンド",
       "zhName": "黑魔导强化",
-      "scName": "",
+      "scName": "黑魔法强化",
       "cnocgName": "黑魔导强化",
       "masterDuelName": "黑魔导强化",
       "release": {
@@ -966,7 +966,10 @@
           "date": "2016-08-05",
           "pack": "THE DARK ILLUSION"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "114932": {
@@ -8106,7 +8109,7 @@
       "jpName": "ピースの輪",
       "jpRuby": "ピースのわ",
       "zhName": "拼图之圈",
-      "scName": "",
+      "scName": "和平之环",
       "cnocgName": "拼图之圈",
       "masterDuelName": "和平之环",
       "release": {
@@ -8118,7 +8121,10 @@
           "date": "2016-04-15",
           "pack": "MILLENNIUM PACK"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "2311090": {
@@ -19122,7 +19128,7 @@
       "jpName": "カオス・ソルジャー",
       "jpRuby": "カオス・ソルジャー",
       "zhName": "混沌战士",
-      "scName": "",
+      "scName": "混沌士兵",
       "cnocgName": "混沌戦士",
       "masterDuelName": "",
       "release": {
@@ -19131,7 +19137,10 @@
           "pack": "幻の「カオス・ソルジャー」GETキャンペーン"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "5414777": {
@@ -40305,7 +40314,7 @@
       "jpName": "ダイス・ダンジョン",
       "jpRuby": "ダイス・ダンジョン",
       "zhName": "骰子地城",
-      "scName": "",
+      "scName": "骰子龙门",
       "cnocgName": "骰子地城",
       "masterDuelName": "骰子地牢",
       "release": {
@@ -40317,7 +40326,10 @@
           "date": "2022-11-18",
           "pack": "BATTLES OF LEGEND: CRYSTAL REVENGE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "11813722": {
@@ -43305,7 +43317,7 @@
       "jpName": "鋼鉄の騎士 ギア・フリード",
       "jpRuby": "こうてつのきし　ギア・フリード",
       "zhName": "钢铁骑士 基亚·弗里德",
-      "scName": "",
+      "scName": "钢铁之骑士 机亚弗里德",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -43314,7 +43326,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "12743620": {
@@ -45678,7 +45693,7 @@
       "jpName": "デューカー・ツイン・ソード",
       "jpRuby": "デューカー・ツイン・ソード",
       "zhName": "二刀公爵",
-      "scName": "",
+      "scName": "双剑爵士",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -45687,7 +45702,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "13452889": {
@@ -80643,7 +80661,7 @@
       "jpName": "カプセル・モンスター・チェス",
       "jpRuby": "カプセル・モンスター・チェス",
       "zhName": "胶囊怪兽棋",
-      "scName": "",
+      "scName": "胶囊怪兽棋",
       "cnocgName": "胶囊怪兽棋",
       "masterDuelName": "",
       "release": {
@@ -80652,7 +80670,10 @@
           "pack": "Vジャンプ 2026年 8月号 付録カード"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "24062258": {
@@ -82935,7 +82956,7 @@
       "jpName": "香水戦術",
       "jpRuby": "アロマ・タクティクス",
       "zhName": "香水战术",
-      "scName": "",
+      "scName": "芬芳香水战术",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -82944,7 +82965,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "24672164": {
@@ -83478,7 +83502,7 @@
       "jpName": "デビルズ・サンクチュアリ",
       "jpRuby": "デビルズ・サンクチュアリ",
       "zhName": "恶魔的圣域",
-      "scName": "",
+      "scName": "魔鬼圣域",
       "cnocgName": "魔鬼的圣域",
       "masterDuelName": "魔鬼圣域",
       "release": {
@@ -83490,7 +83514,10 @@
           "date": "2008-01-08",
           "pack": "CHAMPION PACK GAME FIVE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "24878656": {
@@ -86415,7 +86442,7 @@
       "jpName": "魔の龍札－金龍",
       "jpRuby": "まのドラゴン・カード－きんりゅう",
       "zhName": "魔之龙札-金龙",
-      "scName": "",
+      "scName": "魔之龙牌－金龙",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -86424,7 +86451,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "25800447": {
@@ -88560,7 +88590,7 @@
       "jpName": "罰ゲーム「GREED－欲望の幻像－」",
       "jpRuby": "ばつゲーム「グリード－よくぼうのげんぞう－」",
       "zhName": "惩罚游戏「GREED-欲望的幻象-」",
-      "scName": "",
+      "scName": "惩罚游戏“GREED－欲望的幻像－”",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -88569,7 +88599,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "26517393": {
@@ -88971,7 +89004,7 @@
       "jpName": "稲妻の戦士－ギルフォード・ザ・ライトニング",
       "jpRuby": "いなずまのせんし－ギルフォード・ザ・ライトニング",
       "zhName": "闪电战士-闪电之战士 吉尔福德",
-      "scName": "",
+      "scName": "闪电战士－基尔弗德・雷霆",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -88980,7 +89013,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "26638543": {
@@ -92742,7 +92778,7 @@
       "jpName": "機械龍－リボルバー・ドラゴン",
       "jpRuby": "きかいりゅう－リボルバー・ドラゴン",
       "zhName": "机械龙-左轮手枪龙",
-      "scName": "",
+      "scName": "机械龙－左轮手枪龙",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -92751,7 +92787,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "27863269": {
@@ -95163,7 +95202,7 @@
       "jpName": "幻想師・ノー・フェイス",
       "jpRuby": "イリュージョニスト・ノー・フェイス",
       "zhName": "无脸幻想师",
-      "scName": "",
+      "scName": "幻象师 无面",
       "cnocgName": "幻想师 无脸",
       "masterDuelName": "幻想师・无面者",
       "release": {
@@ -95175,7 +95214,10 @@
           "date": "2002-06-26",
           "pack": "METAL RAIDERS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "28553439": {
@@ -105930,7 +105972,7 @@
       "jpName": "リバイバルスライム",
       "jpRuby": "リバイバルスライム",
       "zhName": "再生史莱姆",
-      "scName": "",
+      "scName": "再生史莱姆",
       "cnocgName": "重生史莱姆",
       "masterDuelName": "复活软泥",
       "release": {
@@ -105942,7 +105984,10 @@
           "date": "2003-03-01",
           "pack": "LABYRINTH OF NIGHTMARE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "31712840": {
@@ -129273,7 +129318,7 @@
       "jpName": "完全なる羽化－究極完全態・グレート・モス",
       "jpRuby": "かんぜんなるうか－きゅうきょくかんぜんたい・グレート・モス",
       "zhName": "完全羽化-究极完全态大飞蛾",
-      "scName": "",
+      "scName": "完全羽化－究极完全态・大飞蛾",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -129282,7 +129327,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "38589847": {
@@ -132168,7 +132216,7 @@
       "jpName": "ブレイドナイト",
       "jpRuby": "ブレイドナイト",
       "zhName": "刀锋骑士",
-      "scName": "",
+      "scName": "刀锋骑士",
       "cnocgName": "利刃骑士",
       "masterDuelName": "刀锋骑士",
       "release": {
@@ -132180,7 +132228,10 @@
           "date": "2004-09-01",
           "pack": "COLLECTIBLE TIN SERIES 1"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "39512984": {
@@ -147102,7 +147153,7 @@
       "jpName": "決闘塔アルカトラズ",
       "jpRuby": "デュエル・タワーアルカトラズ",
       "zhName": "决斗塔 阿尔卡特拉斯",
-      "scName": "",
+      "scName": "决斗塔 阿尔卡特拉斯",
       "cnocgName": "决斗塔 阿尔卡特拉斯",
       "masterDuelName": "决斗塔 阿尔卡特拉斯",
       "release": {
@@ -147114,7 +147165,10 @@
           "date": "2022-09-16",
           "pack": "2022 TIN OF THE PHARAOH'S GODS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "43944080": {
@@ -158235,7 +158289,7 @@
       "jpName": "ディメンジョン・ダイス",
       "jpRuby": "ディメンジョン・ダイス",
       "zhName": "次元解骰",
-      "scName": "",
+      "scName": "次元骰子",
       "cnocgName": "次元骰子",
       "masterDuelName": "次元骰子",
       "release": {
@@ -158247,7 +158301,10 @@
           "date": "2022-11-18",
           "pack": "BATTLES OF LEGEND: CRYSTAL REVENGE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "47295267": {
@@ -160869,7 +160926,7 @@
       "jpName": "宿命の決闘",
       "jpRuby": "しゅくめいのデュエル",
       "zhName": "宿命的决斗",
-      "scName": "",
+      "scName": "宿命的决斗",
       "cnocgName": "宿命的决斗",
       "masterDuelName": "",
       "release": {
@@ -160878,7 +160935,10 @@
           "pack": "Vジャンプ 2026年 10月号 付録カード"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "48130397": {
@@ -163944,7 +164004,7 @@
       "jpName": "マジックカード「エネミーコントローラー」",
       "jpRuby": "マジックカード「エネミーコントローラー」",
       "zhName": "魔法卡「敌人操纵器」",
-      "scName": "",
+      "scName": "魔法卡“敌人控制器”",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -163953,7 +164013,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "49127943": {
@@ -165618,7 +165681,7 @@
       "jpName": "黒・魔・導・爆・裂・破",
       "jpRuby": "ブラック・バーニング",
       "zhName": "黑·魔·导·爆·裂·破",
-      "scName": "",
+      "scName": "黑・魔・导・爆・裂・破",
       "cnocgName": "黑·魔·导·爆·裂·破",
       "masterDuelName": "黑・魔・导・爆・裂・破",
       "release": {
@@ -165630,7 +165693,10 @@
           "date": "2016-10-07",
           "pack": "LEGENDARY DECKS II"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "49721684": {
@@ -166695,7 +166761,7 @@
       "jpName": "闇魔導の覇王",
       "jpRuby": "やみまどうのはおう",
       "zhName": "暗魔导的霸王",
-      "scName": "",
+      "scName": "暗魔导之霸王",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -166704,7 +166770,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "50073633": {
@@ -169323,7 +169392,7 @@
       "jpName": "閃光の封殺剣",
       "jpRuby": "せんこうのふうさつけん",
       "zhName": "闪光之封杀剑",
-      "scName": "",
+      "scName": "闪光的封杀剑",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -169332,7 +169401,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "50855622": {
@@ -170217,7 +170289,7 @@
       "jpName": "スーパークリティカル",
       "jpRuby": "スーパークリティカル",
       "zhName": "超级暴击",
-      "scName": "",
+      "scName": "超级暴击",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -170226,7 +170298,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "51194046": {
@@ -175908,7 +175983,7 @@
       "jpName": "ゾンバイア",
       "jpRuby": "ゾンバイア",
       "zhName": "尸魔侠",
-      "scName": "",
+      "scName": "尸魔侠",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -175917,7 +175992,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "52918032": {
@@ -176205,7 +176283,7 @@
       "jpName": "波動の超魔導剣士－ブラック・パラディン",
       "jpRuby": "はどうのちょうまどうけんし－ブラック・パラディン",
       "zhName": "波动之超魔导剑士-黑魔导剑士",
-      "scName": "",
+      "scName": "波动的超魔导剑士－黑圣骑",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -176214,7 +176292,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "53039326": {
@@ -197073,7 +197154,7 @@
       "jpName": "蘇りし天空神",
       "jpRuby": "よみがえりしてんくうしん",
       "zhName": "苏生的天空神",
-      "scName": "",
+      "scName": "复苏之天空神",
       "cnocgName": "复苏的天空神",
       "masterDuelName": "复苏的天空神",
       "release": {
@@ -197085,7 +197166,10 @@
           "date": "2022-09-16",
           "pack": "2022 TIN OF THE PHARAOH'S GODS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "59106048": {
@@ -202278,7 +202362,7 @@
       "jpName": "師弟の絆",
       "jpRuby": "していのきずな",
       "zhName": "师徒的牵绊",
-      "scName": "",
+      "scName": "师徒之绊",
       "cnocgName": "师徒的牵绊",
       "masterDuelName": "师徒羁绊",
       "release": {
@@ -202290,7 +202374,10 @@
           "date": "2019-04-03",
           "pack": "DUEL POWER"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "60715406": {
@@ -210195,7 +210282,7 @@
       "jpName": "幻想の邪眼－サクリファイス",
       "jpRuby": "げんそうのじゃがん－サクリファイス",
       "zhName": "幻想之邪眼-纳祭之魔",
-      "scName": "",
+      "scName": "幻想的邪眼－纳祭魔",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -210204,7 +210291,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "63251695": {
@@ -215397,7 +215487,7 @@
       "jpName": "ハーピィ・レディ－華麗なる分身－",
       "jpRuby": "ハーピィ・レディ－かれいなるぶんしん－",
       "zhName": "鹰身女郎-华丽的分身-",
-      "scName": "",
+      "scName": "神鹰女郎－华丽的分身－",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -215406,7 +215496,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "64973287": {
@@ -220791,7 +220884,7 @@
       "jpName": "闇・道化師のサギー",
       "jpRuby": "やみ・どうけしのサギー",
       "zhName": "暗道化师 扎奇",
-      "scName": "",
+      "scName": "暗小丑扎奇",
       "cnocgName": "暗小丑 沙基",
       "masterDuelName": "黑暗小丑沙奇",
       "release": {
@@ -220803,7 +220896,10 @@
           "date": "2002-06-26",
           "pack": "METAL RAIDERS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "66604523": {
@@ -232422,7 +232518,7 @@
       "jpName": "黒・魔・導・連・弾",
       "jpRuby": "ブラックツインバースト",
       "zhName": "黑·魔·导·连·弹",
-      "scName": "",
+      "scName": "黑・魔・导・连・弹",
       "cnocgName": "黑·魔·导·连·弹",
       "masterDuelName": "黑・魔・导・连・弹",
       "release": {
@@ -232434,7 +232530,10 @@
           "date": "2019-04-03",
           "pack": "DUEL POWER"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "70180284": {
@@ -242655,7 +242754,7 @@
       "jpName": "邪悪なる魔王－ゾーク",
       "jpRuby": "じゃあくなるまおう－ゾーク",
       "zhName": "邪恶的魔王-佐克",
-      "scName": "",
+      "scName": "邪恶的魔王－佐克",
       "cnocgName": "邪恶的魔王-佐克",
       "masterDuelName": "邪恶的魔王－佐克",
       "release": {
@@ -242664,7 +242763,10 @@
           "pack": "Vジャンプ 2026年 9月号 付録カード"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "73333463": {
@@ -248589,7 +248691,7 @@
       "jpName": "黒・爆・裂・破・魔・導",
       "jpRuby": "ブラック・バーニング・マジック",
       "zhName": "黑·爆·裂·破·魔·导",
-      "scName": "",
+      "scName": "黑・爆・裂・破・魔・导",
       "cnocgName": "黑·爆·裂·破·魔·导",
       "masterDuelName": "黑・爆・裂・破・魔・导",
       "release": {
@@ -248601,7 +248703,10 @@
           "date": "2016-10-07",
           "pack": "LEGENDARY DECKS II"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "75191028": {
@@ -257871,7 +257976,7 @@
       "jpName": "バスター・ブレイダー",
       "jpRuby": "バスター・ブレイダー",
       "zhName": "破坏之剑士",
-      "scName": "",
+      "scName": "毁灭剑士",
       "cnocgName": "龙破坏之剑士",
       "masterDuelName": "毁灭剑士",
       "release": {
@@ -257883,7 +257988,10 @@
           "date": "2002-10-01",
           "pack": "DUELIST LEAGUE SERIES 1"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "78199891": {
@@ -261093,7 +261201,7 @@
       "jpName": "ソウルエナジーMAX！！",
       "jpRuby": "ソウルエナジーマックス！！",
       "zhName": "灵魂能量最大级！！",
-      "scName": "",
+      "scName": "灵魂能量MAX！！",
       "cnocgName": "灵魂能源MAX！！",
       "masterDuelName": "灵魂能力MAX！！",
       "release": {
@@ -261105,7 +261213,10 @@
           "date": "2022-09-16",
           "pack": "2022 TIN OF THE PHARAOH'S GODS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "79371769": {
@@ -264444,7 +264555,7 @@
       "jpName": "マジシャンズ・ヴァルキリア",
       "jpRuby": "マジシャンズ・ヴァルキリア",
       "zhName": "魔术女武神",
-      "scName": "",
+      "scName": "魔导女武神",
       "cnocgName": "魔导士瓦尔基莉",
       "masterDuelName": "魔导女武神",
       "release": {
@@ -264456,7 +264567,10 @@
           "date": "2006-11-01",
           "pack": "SHONEN JUMP Promotional Card - November 2006 -"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "80312545": {
@@ -280497,7 +280611,7 @@
       "jpName": "魂への引導",
       "jpRuby": "たましいへのいんどう",
       "zhName": "对灵魂的引导",
-      "scName": "",
+      "scName": "魂之引渡",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -280506,7 +280620,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "85121942": {
@@ -280680,7 +280797,7 @@
       "jpName": "粉砕せし破壊神",
       "jpRuby": "ふんさいせしはかいしん",
       "zhName": "粉碎的破坏神",
-      "scName": "",
+      "scName": "粉碎之破坏神",
       "cnocgName": "粉碎的破坏神",
       "masterDuelName": "粉碎之破坏神",
       "release": {
@@ -280692,7 +280809,10 @@
           "date": "2022-09-16",
           "pack": "2022 TIN OF THE PHARAOH'S GODS"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "85215458": {
@@ -284343,7 +284463,7 @@
       "jpName": "暗黒魔族ギルファー・デーモン－暗黒魔炎葬",
       "jpRuby": "あんこくまぞくギルファー・デーモン－ギルファーフレイム",
       "zhName": "暗黑魔族 基尔法恶魔-暗黑魔炎葬",
-      "scName": "",
+      "scName": "暗黑魔族 基尔法恶魔－暗黑魔炎葬",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -284352,7 +284472,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "86346363": {
@@ -287358,7 +287481,7 @@
       "jpName": "属性反発作用",
       "jpRuby": "ぞくせいはんぱつさよう",
       "zhName": "属性反拨作用",
-      "scName": "",
+      "scName": "属性反斥作用",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -287367,7 +287490,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "87468732": {
@@ -290001,7 +290127,7 @@
       "jpName": "環境適応力",
       "jpRuby": "フィールド・パワーソース",
       "zhName": "环境适应力",
-      "scName": "",
+      "scName": "环境适应力",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -290010,7 +290136,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "88289295": {
@@ -290040,7 +290169,7 @@
       "jpName": "魔の龍札－土龍",
       "jpRuby": "まのドラゴン・カード－どりゅう",
       "zhName": "魔之龙札-土龙",
-      "scName": "",
+      "scName": "魔之龙牌－土龙",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -290049,7 +290178,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "88301393": {
@@ -291531,7 +291663,7 @@
       "jpName": "熱き決闘者たち",
       "jpRuby": "あつきデュエリストたち",
       "zhName": "炽热的决斗者们",
-      "scName": "",
+      "scName": "热烈的决斗者们",
       "cnocgName": "炽热的决斗者们",
       "masterDuelName": "热血的决斗者们",
       "release": {
@@ -291543,7 +291675,10 @@
           "date": "2017-03-31",
           "pack": "DUELIST SAGA"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "88875132": {
@@ -295764,7 +295899,7 @@
       "jpName": "死の世界の支配者－ダーク・ネクロフィア",
       "jpRuby": "しのせかいのしはいしゃ－ダーク・ネクロフィア",
       "zhName": "死之世界的支配者-暗黑人偶 妮可罗菲娅",
-      "scName": "",
+      "scName": "死之世界的支配者－黑暗恐惧死灵",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -295773,7 +295908,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "90263923": {
@@ -299595,7 +299733,7 @@
       "jpName": "神を超えたしもべ－青眼の究極竜",
       "jpRuby": "かみをこえたしもべ－ブルーアイズ・アルティメットドラゴン",
       "zhName": "超越神的仆人-青眼究极龙",
-      "scName": "",
+      "scName": "超越神的仆从－青眼究极龙",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -299604,7 +299742,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "91468551": {
@@ -299820,7 +299961,7 @@
       "jpName": "インセクト女王",
       "jpRuby": "インセクトクイーン",
       "zhName": "昆虫女王",
-      "scName": "",
+      "scName": "昆虫女王",
       "cnocgName": "昆虫女王",
       "masterDuelName": "昆虫女王",
       "release": {
@@ -299832,7 +299973,10 @@
           "date": "2004-09-01",
           "pack": "COLLECTIBLE TIN SERIES 1"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "91530236": {
@@ -299997,7 +300141,7 @@
       "jpName": "業火の魔神エクゾディア",
       "jpRuby": "ごうかのまじんエクゾディア",
       "zhName": "业火之魔神 艾克佐迪亚",
-      "scName": "",
+      "scName": "业火的魔神 艾克佐迪亚",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -300006,7 +300150,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "91584698": {
@@ -322029,7 +322176,7 @@
       "jpName": "超魔導剣士－ブラック・パラディン",
       "jpRuby": "ちょうまどうけんし－ブラック・パラディン",
       "zhName": "超魔导剑士-黑魔导剑士",
-      "scName": "",
+      "scName": "超魔导剑士－黑暗帕拉丁",
       "cnocgName": "超魔导剑士-黑帕拉丁",
       "masterDuelName": "超魔导剑士－黑暗帕拉丁",
       "release": {
@@ -322041,7 +322188,10 @@
           "date": "2003-10-10",
           "pack": "MAGICIAN'S FORCE"
         },
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "98506199": {
@@ -325263,7 +325413,7 @@
       "jpName": "沈黙の闘者－サイレント・マジシャン",
       "jpRuby": "ちんもくのとうしゃ－サイレント・マジシャン",
       "zhName": "沉默斗者-沉默魔术师",
-      "scName": "",
+      "scName": "沉默的斗者－沉默魔术师",
       "cnocgName": "",
       "masterDuelName": "",
       "release": {
@@ -325272,7 +325422,10 @@
           "pack": "ORIGINAL ARTWORK COLLECTION"
         },
         "en": null,
-        "sc": null
+        "sc": {
+          "date": "2026-12-26",
+          "pack": "源绘典藏包"
+        }
       }
     },
     "99523325": {
@@ -326701,6 +326854,42 @@
         "jp": {
           "date": "2026-12-21",
           "pack": "Vジャンプ 2027年 2月号 付録カード"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100264005": {
+      "cid": 24190,
+      "enName": "",
+      "jpName": "反撃の手札",
+      "jpRuby": "はんげきのてふだ",
+      "zhName": "反击的手札",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-28",
+          "pack": "THE GOD OF OSIRIS PACK"
+        },
+        "en": null,
+        "sc": null
+      }
+    },
+    "100264006": {
+      "cid": 24191,
+      "enName": "",
+      "jpName": "召雷弾",
+      "jpRuby": "しょうらいだん",
+      "zhName": "召雷弹",
+      "scName": "",
+      "cnocgName": "",
+      "masterDuelName": "",
+      "release": {
+        "jp": {
+          "date": "2026-12-28",
+          "pack": "THE GOD OF OSIRIS PACK"
         },
         "en": null,
         "sc": null
